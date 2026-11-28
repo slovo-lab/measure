@@ -55,7 +55,7 @@ A name the library accepts is only a candidate. **Before a difference is called 
 - **convert-units: `t` is the short ton** (907 kg), described in its own unit list as "Tons (imperial)"; the metric tonne is `mt`. Documented, so not reported. Worth knowing: `t` is the SI symbol for the tonne, so an agent writing "2 t" gets 1814 kg.
 - **MetroloPy and mathjs: `ct` is read as centitonne** (prefix c on t), not carat; the sweep's name list was wrong for them. Not a fault of either.
 
-Nothing has been sent to anyone. Reports for the new findings are prepared in [`../../reports/2026-11-28-definitions-sweep.md`](../../reports/2026-11-28-definitions-sweep.md) and wait for the owner's yes, one by one.
+All four reports were sent the same evening after the owner's yes: astropy 20965, ucon 397, mathjs 3849, and a comment on js-quantities 153 ([texts](../../reports/2026-11-28-definitions-sweep.md)).
 
 ## Not done yet
 

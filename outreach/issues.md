@@ -48,3 +48,5 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 - **js-quantities 153: a contributor asked how we would fix it.** A reply with the exact constants was posted at 17:45 after the owner's yes; it offers a pull request, which would need his second yes.
 - astropy 20948: no change since 26 November (kept open, low priority).
 - No other answers. No answer to the e-mail of 25 November.
+
+28 November 2026, 18:10 to 18:20, from the definitions sweep, after the owner's yes: astropy 20965 (pound-force, horsepower), ucon 397 (horsepower, troy ounce), mathjs 3849 (psi, horsepower), and a second comment on js-quantities 153 (five more constants). Twenty outside issues in all, one e-mail. No answers yet.
