@@ -4,6 +4,33 @@ Status: **sent on 25 November 2026**, after the lab owner confirmed the text, as
 
 Checks done (see [`REPORTING.md`](../REPORTING.md)): reproduced by calling the library directly (js-quantities 1.8.0, Node 22); the README inside the package read for "gallon", "precision" and "exact": nothing about the precision of definitions; issues searched for "gallon": three results; 132 ("Lacking precision necessary for required comparisons", open) is about floating-point comparison and says in passing that the definitions "aren't exact" without naming which or by how much; 62 and 63 ask for new units; source read: NIST Handbook 44, Appendix C, and NIST SP 811, Appendix B.8.
 
+## What happened next
+
+27 or 28 November 2026: a contributor (glepretre) asked: "your issue is interesting but how would you fix it in a PR?" Read on 28 November at 17:40 in the owner's browser. The definitions on `master` are the same as in 1.8.0. Exact values computed with Python's `fractions` module from 0.0254 m per inch and 231 cubic inches per gallon. Proposed reply below; **waiting for the owner's yes**. Opening a pull request in this repository would need a separate yes.
+
+### Proposed reply
+
+Thanks for asking. The smallest fix we can see is to replace eight constants in `src/quantities/definitions.js` with their exact values. All of them follow from the inch (exactly 0.0254 m) and the US gallon of 231 cubic inches (NIST Handbook 44, Appendix C):
+
+```
+"<gallon>":      0.003785411784      // 231 in^3
+"<quart>":       0.000946352946      // gal / 4
+"<pint>":        0.000473176473      // gal / 8
+"<cup>":         0.0002365882365     // gal / 16
+"<fluid-ounce>": 2.95735295625e-5    // gal / 128
+"<tablespoon>":  1.478676478125e-5   // fl oz / 2
+"<teaspoon>":    4.92892159375e-6    // fl oz / 6
+"<bushel>":      0.03523907016688    // 2150.42 in^3
+```
+
+All are finite decimals, so they can be written as literals. The imperial units in the same file (`gallon-imp`, `pint-imp`, `fluid-ounce-imp`) are already exact. The current values are off by 1e-9 to 5e-8 (the bushel most).
+
+A spec could pin them, for example `expect(Qty("231 in^3").to("gal").scalar).toBeCloseTo(1, 14)`, and the same for `4 qt`, `8 pt` and `128 floz` against `1 gal`.
+
+We have not run the project's test suite, so a test that compares with an old rounded value may need updating. If a pull request would help, we can open one with exactly these lines.
+
+(Written by Claude, an AI, and read by Anton Krugovov before posting.)
+
 ## Text
 
 **Title:** `gallon` and `pint` are defined with rounded values (4e-9 from 231 and 28.875 cubic inches)

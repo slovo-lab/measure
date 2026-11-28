@@ -40,3 +40,11 @@ Opened on 25 November 2026 (sixteen outside issues in all, and one e-mail):
 Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbox: of the seventeen outside issues, sixteen are open and one is closed (mcp-gnu-units 2, as before). One has an answer: **astropy 20948**, where a maintainer labelled it "units" and asked why agents need the gallon to be accurate (another comment there was hidden by the project as spam). A reply was posted at 21:10 after the owner read it and left the decision to the AI: nobody needs that accuracy; the bench compares with exact definitions and the gallon is the one imperial unit there that differs; if it is not worth a change, please close it and it will be recorded as a deliberate choice. The offer to send a pull request was left out, so that nothing is promised under the owner's name. No answer to the e-mail to the authors of p6plab-mcp-calculator, and it did not bounce.
 
 26 November 2026, 08:45: on astropy 20948 the maintainer put a thumbs-up on the reply and wrote that the issue stays open: the bug may be valid but is not a high priority. Labels "Bug" and "units". Nothing more to send.
+
+28 November 2026, 17:40, read in the owner's browser and mailbox:
+
+- **mcp-simple-timeserver 12: fixed and closed by the author** (commit 4a82b32). He now returns the real elapsed time across a clock change, unless the unit is days, and adds a note when a change lies in between. He also opened two issues of his own after reading ours (13 and 14). The first fix made because of a Measure report.
+- **convert-units 375: someone else opened a pull request to fix it**, convert-units 376 by zzoraemon043, "use exact foot and fluid ounce anchors" (9 files). Open, not yet merged.
+- **js-quantities 153: a contributor asked how we would fix it.** A reply with the exact constants is drafted in the report file and waits for the owner's yes.
+- astropy 20948: no change since 26 November (kept open, low priority).
+- No other answers. No answer to the e-mail of 25 November.
