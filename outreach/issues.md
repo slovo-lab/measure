@@ -50,3 +50,5 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 - No other answers. No answer to the e-mail of 25 November.
 
 28 November 2026, 18:10 to 18:20, from the definitions sweep, after the owner's yes: astropy 20965 (pound-force, horsepower), ucon 397 (horsepower, troy ounce), mathjs 3849 (psi, horsepower), and a second comment on js-quantities 153 (five more constants). Twenty outside issues in all, one e-mail. No answers yet.
+
+28 November 2026, 20:37: a note (not a fault report) to the author of quantity-guard, the nearest neighbour found by the census: https://github.com/Adeniyikayodee/quantity-guard/issues/2 ([text](../reports/2026-11-28-quantity-guard.md)). Twenty-one outside issues in all, one e-mail.
