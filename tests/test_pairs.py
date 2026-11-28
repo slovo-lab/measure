@@ -462,3 +462,16 @@ class NumberParsing(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DefinitionsSweepReference(unittest.TestCase):
+    """The sweep's exact values agree with what NIST prints for the same units."""
+
+    def test_every_value_agrees_with_nist(self):
+        import importlib.util
+        path = os.path.join(ROOT, "sweeps", "definitions", "reference.py")
+        spec = importlib.util.spec_from_file_location("sweep_reference", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        self.assertEqual(module.check(), [])
+        self.assertEqual(len(module.UNITS), len({u[0] for u in module.UNITS}))

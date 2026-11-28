@@ -1,0 +1,52 @@
+"""Names to try for each reference unit, most explicit first.
+
+A name that a library accepts is only a candidate: before a difference is
+called a finding, the library's own definition of that name is read, because
+a library's "cup" or "ton" may be a different unit with the same word.
+Written by Claude (AI).
+"""
+CANDIDATES = {
+    "inch": ["inch", "in"], "foot": ["foot", "ft"], "yard": ["yard", "yd"],
+    "mile": ["international_mile", "mile", "mi"], "nautical_mile": ["nautical_mile", "nmi", "naut-mile"],
+    "mil": ["mil", "thou"], "angstrom": ["angstrom", "Angstrom", "AA", "ang"],
+    "square_inch": ["square_inch", "sq_in", "in^2", "in**2", "inch**2", "in2"],
+    "square_foot": ["square_foot", "sq_ft", "ft^2", "ft**2", "ft2", "sqft"],
+    "square_yard": ["square_yard", "yd^2", "yd**2", "yd2"],
+    "square_mile": ["square_mile", "mi^2", "mi**2", "mile**2", "mi2"],
+    "hectare": ["hectare", "ha"],
+    "cubic_inch": ["cubic_inch", "in^3", "in**3", "inch**3", "in3"],
+    "cubic_foot": ["cubic_foot", "ft^3", "ft**3", "ft3"],
+    "cubic_yard": ["cubic_yard", "yd^3", "yd**3", "yd3"],
+    "litre": ["liter", "litre", "L", "l"],
+    "us_gallon": ["US_liquid_gallon", "us_gallon", "gallon", "gal"],
+    "us_quart": ["US_liquid_quart", "us_quart", "quart", "qt"],
+    "us_pint": ["US_liquid_pint", "us_pint", "liquid_pint", "pint", "pt", "pnt"],
+    "us_cup": ["us_cup", "cup", "cu", "cups"],
+    "us_fluid_ounce": ["US_fluid_ounce", "us_fluid_ounce", "fluid_ounce", "floz", "fl-oz", "foz", "fl_oz"],
+    "us_tablespoon": ["us_tablespoon", "tablespoon", "tbsp", "Tbs"],
+    "us_teaspoon": ["us_teaspoon", "teaspoon", "tsp"],
+    "us_bushel": ["US_bushel", "us_bushel", "bushel", "bu"],
+    "us_dry_pint": ["US_dry_pint", "dry_pint", "drypint"],
+    "oil_barrel": ["oil_barrel", "barrel_petroleum", "oilbarrel", "bbl"],
+    "imperial_gallon": ["imperial_gallon", "UK_liquid_gallon", "UK_gallon", "brgallon", "galimp", "gallon-imp"],
+    "imperial_fluid_ounce": ["imperial_fluid_ounce", "UK_fluid_ounce", "brfloz", "flozimp", "fluid-ounce-imp"],
+    "pound": ["avoirdupois_pound", "pound", "lb"], "ounce": ["avoirdupois_ounce", "ounce", "oz"],
+    "grain": ["grain", "gr"], "troy_ounce": ["troy_ounce", "ozt", "oz_t", "troyounce"],
+    "short_hundredweight": ["short_hundredweight", "US_hundredweight", "hundredweight", "cwt"],
+    "long_hundredweight": ["long_hundredweight", "UK_hundredweight", "brhundredweight"],
+    "short_ton": ["short_ton", "US_ton", "ton", "tn"], "long_ton": ["long_ton", "UK_ton", "brton"],
+    "tonne": ["tonne", "metric_ton", "t"], "metric_carat": ["metric_carat", "carat", "ct"],
+    "kilogram_force": ["kilogram_force", "kgf", "kilopond", "kp"],
+    "pound_force": ["pound_force", "lbf"], "dyne": ["dyne", "dyn"],
+    "psi": ["psi", "pound_force_per_square_inch"],
+    "atmosphere": ["standard_atmosphere", "atmosphere", "atm"], "bar": ["bar"],
+    "kgf_per_cm2": ["technical_atmosphere", "at", "kgf/cm^2", "kgf/cm**2"],
+    "calorie_thermochemical": ["thermochemical_calorie", "calorie_th", "cal_th", "thermcalorie", "calorie", "cal"],
+    "calorie_international": ["international_calorie", "calorie_IT", "cal_IT", "IT_calorie", "calIT"],
+    "kilowatt_hour": ["kilowatt_hour", "kWh", "kW*h", "kW*hr"], "erg": ["erg"],
+    "foot_pound_force": ["foot_pound", "ft_lbf", "ft*lbf", "foot*pound_force"],
+    "horsepower": ["mechanical_horsepower", "horsepower", "hp"],
+    "mile_per_hour": ["mile_per_hour", "mph", "mi/h", "mile/hr"],
+    "knot": ["knot", "kt", "kn"], "foot_per_second": ["foot_per_second", "fps", "ft/s"],
+    "minute": ["minute", "min"], "hour": ["hour", "h", "hr"], "day": ["day", "d"],
+}
