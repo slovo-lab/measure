@@ -45,6 +45,6 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 
 - **mcp-simple-timeserver 12: fixed and closed by the author** (commit 4a82b32). He now returns the real elapsed time across a clock change, unless the unit is days, and adds a note when a change lies in between. He also opened two issues of his own after reading ours (13 and 14). The first fix made because of a Measure report.
 - **convert-units 375: someone else opened a pull request to fix it**, convert-units 376 by zzoraemon043, "use exact foot and fluid ounce anchors" (9 files). Open, not yet merged.
-- **js-quantities 153: a contributor asked how we would fix it.** A reply with the exact constants is drafted in the report file and waits for the owner's yes.
+- **js-quantities 153: a contributor asked how we would fix it.** A reply with the exact constants was posted at 17:45 after the owner's yes; it offers a pull request, which would need his second yes.
 - astropy 20948: no change since 26 November (kept open, low priority).
 - No other answers. No answer to the e-mail of 25 November.
