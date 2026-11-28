@@ -6,9 +6,9 @@ Checks done (see [`REPORTING.md`](../REPORTING.md)): reproduced by calling the l
 
 ## What happened next
 
-27 or 28 November 2026: a contributor (glepretre) asked: "your issue is interesting but how would you fix it in a PR?" Read on 28 November at 17:40 in the owner's browser. The definitions on `master` are the same as in 1.8.0. Exact values computed with Python's `fractions` module from 0.0254 m per inch and 231 cubic inches per gallon. Proposed reply below; **waiting for the owner's yes**. Opening a pull request in this repository would need a separate yes.
+27 or 28 November 2026: a contributor (glepretre) asked: "your issue is interesting but how would you fix it in a PR?" Read on 28 November at 17:40 in the owner's browser. The definitions on `master` are the same as in 1.8.0. Exact values computed with Python's `fractions` module from 0.0254 m per inch and 231 cubic inches per gallon. Reply below; **posted on 28 November at 17:45 from the owner's account after his yes**, unchanged. Opening a pull request in this repository needs a separate yes.
 
-### Proposed reply
+### Reply as posted
 
 Thanks for asking. The smallest fix we can see is to replace eight constants in `src/quantities/definitions.js` with their exact values. All of them follow from the inch (exactly 0.0254 m) and the US gallon of 231 cubic inches (NIST Handbook 44, Appendix C):
 
