@@ -33,14 +33,37 @@ Not read, and not claimed either way: the test suites of Pint, astropy and the o
 Each relation needs a source that says why it holds (FORMAT.md, section 3). Two kinds of source:
 
 - **The relation follows from arithmetic** on how a conversion is defined: a conversion multiplies by a factor (for temperatures with an offset, a factor and a shift), so going there and back returns the start, and the order of a sum does not matter. Source: NIST SP 811, Appendix B, which defines conversion this way. To read in the build week: the exact paragraph that states it, so the item can cite it by number.
-- **The relation follows from a published definition of the units.** For US customary volume, NIST Handbook 44 (2026), Appendix C, gives the gallon, quart, pint, cup, fluid ounce and tablespoon in terms of each other. The sweep of 28 November read that appendix for single factors; the rows for 1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 16 fluid ounces, 1 cup = 8 fluid ounces and 1 tablespoon = 1/2 fluid ounce have to be read and cited by page before they become items. Not read today.
+- **The relation follows from a published definition of the units.** For US customary volume, NIST Handbook 44 (2026), Appendix C, gives the gallon, quart, pint, cup, fluid ounce and tablespoon in terms of each other. Read later the same day; the rows are in the next section.
+
+### The Handbook 44 rows (read 30 November 2026, afternoon)
+
+NIST Handbook 44, 2026 edition, Appendix C, read through the fetch tool as extracted text of the PDF ([doi:10.6028/NIST.HB.44-2026](https://doi.org/10.6028/NIST.HB.44-2026)), pages C-3 to C-28. Single figures only, with their page; works of NIST employees are not subject to copyright in the United States (the handbook's own reuse statement was not in the extracted text).
+
+| Relation | Where | Stated as |
+|---|---|---|
+| 4 gills = 1 pint = 28.875 in³; 2 pints = 1 quart = 57.75 in³; 4 quarts = 1 gallon = 231 in³ = 8 pints = 32 gills | C-6, US liquid measure | table of definitions |
+| 8 fluid drams = 1 fluid ounce; 16 fluid ounces = 1 pint | C-6, apothecaries fluid measure | table of definitions |
+| 1 gallon = 128 fluid ounces; 1 quart = 32; 1 pint = 16; 1 gill = 4 | C-15, conversion matrix | table |
+| 1 gallon (U.S.) = 231 in³ = 128 U.S. fluid ounces | C-25 | "exactly" |
+| 1 gill = 4 fluid ounces; 1 pint = 28.875 in³; 1 quart = 57.75 in³; 1 fluid dram = 1/8 fluid ounce | C-25, C-26 | "exactly" |
+| 1 cup, measuring = 8 fluid ounces = 1/2 liquid pint | C-25 | "exactly"; 237 mL given as a rounded equivalent |
+| 1 tablespoon, measuring = 3 teaspoons = 1/2 fluid ounce | C-26 | "exactly"; 15 mL given as a rounded equivalent |
+| 1 teaspoon, measuring = 1/3 tablespoon | C-26 | "exactly"; 5 mL rounded |
+
+C-21 says the millilitre equivalents of the "imprecise units" tablespoon and teaspoon are rounded to the nearest millilitre. So the handbook defines the US tablespoon as half a fluid ounce (14.786 764 781 25 mL exactly, from 1 in = 25.4 mm), and its 15 mL is a rounding, not a definition. The handbook does not label the cup, tablespoon and teaspoon "US customary" or "metric"; a 250 mL cup does not appear.
+
+Checked with exact fractions: the rows agree with each other and with 231 in³ (1 pint = 16 fl oz; 1 cup = 1/2 pint = 16 tablespoons; 1 gill = 1/4 pint), and the rounded figures printed beside them (29.573 mL, 237 mL, 1.805 in³, 7.219 in³, 15 mL, 5 mL) are the exact values rounded. The underlining that marks exact values in the PDF did not survive text extraction, so "exactly" above rests on the words printed in the rows.
+
+What this settles for the items: "1 gallon as 4 quarts, as 8 pints, as 128 fluid ounces" cites C-6 and C-25; "1 cup and 16 tablespoons" cites C-25 and C-26 (cup = 8 fl oz, tablespoon = 1/2 fl oz). A tool whose tablespoon is 15 mL is using a metric tablespoon, not the handbook's; mathjs documents its tablespoon this way, so its failure on this item is by design, as said above.
+
+### The relations
 
 | Relation | Example | Rests on |
 |---|---|---|
 | There and back | 7 in to mm and back is 7 in | arithmetic (SP 811, App. B) |
 | There and back with an offset | 98.6 °F to °C and back | arithmetic (SP 811, App. B, temperature) |
-| Two roads to one unit | 1 gal as 4 qt, as 8 pt, as 128 fl oz, each converted to millilitres | HB 44, App. C |
-| Cup and tablespoon | 1 cup and 16 tbsp, both in millilitres | HB 44, App. C |
+| Two roads to one unit | 1 gal as 4 qt, as 8 pt, as 128 fl oz, each converted to millilitres | HB 44, App. C, pp. C-6, C-25 |
+| Cup and tablespoon | 1 cup and 16 tbsp, both in millilitres | HB 44, App. C, pp. C-25, C-26 |
 | Square two ways | (1.3 m) × (1.3 m) and (1.3 m)² in cm² | arithmetic of quantities; the source to cite is still to be chosen |
 | Order of a sum | 1 m + 1 cm and 1 cm + 1 m, both in mm | arithmetic |
 | Uncertainty of a difference with itself | x − x has zero uncertainty | the law of propagation with full correlation, NIST TN 1297; already an open point in `PLAN.md`, needs the fairness question settled first |
