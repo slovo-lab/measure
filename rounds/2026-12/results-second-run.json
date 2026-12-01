@@ -1,0 +1,4213 @@
+{
+  "client": "mcp==1.30.0",
+  "commits": {
+    "mcp-units": "913fee989cbf66659d1197aea707fb102f7d5c0e",
+    "measurement-uncertainty-mcp": "fe254e0e32023606841547e7be234797385884b4"
+  },
+  "pairs": 43,
+  "pairs_commit": "cb2c68fcac30624f426d369939225c940d7d6be7",
+  "python": "3.13.18",
+  "reports": [
+    {
+      "key": "pint",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 1.1033989721909166e-14,
+              "got": 68.03885550000001,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": 1.6217188900111887e-16,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 25.0,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 0.0,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.684341886080802e-14,
+              "got": 37.00000000000006,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 1.5363086178596762e-15,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "no function for a Type A evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no function for a Type B evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 20.0,
+              "name": "value",
+              "ok": true,
+              "reference": "20",
+              "relative_difference": 0.0,
+              "unit": "W"
+            },
+            {
+              "difference": -4.201678524395902e-14,
+              "got": 0.447213595499958,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.447213595500",
+              "relative_difference": -9.395238800149362e-14,
+              "unit": "W"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 80.0,
+              "name": "value",
+              "ok": true,
+              "reference": "80",
+              "relative_difference": 0.0,
+              "unit": "mm"
+            },
+            {
+              "difference": 1.457167719820518e-19,
+              "got": 0.007,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.007",
+              "relative_difference": 2.0816681711721685e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "refused: Cannot convert from 'meter' ([length]) to 'second' ([time])",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.4087398742267396e-16,
+              "got": 1.8287999999999998,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": -1.31711497934533e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.551115123125783e-17,
+              "got": 0.25000000000000006,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 2.220446049250313e-16,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 250000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": 0.0,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.684341886080802e-15,
+              "got": 233.15,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": 2.438062142861163e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "refused: Cannot convert from 'meter' ([length]) to 'kilogram' ([mass])",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "refused: Cannot convert from 'volt' ([mass] * [length] ** 2 / [time] ** 3 / [current]) to 'ampere' ([current])",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.021849685566849e-17,
+              "got": 0.45719999999999994,
+              "name": "value",
+              "ok": true,
+              "reference": "0.4572",
+              "relative_difference": -1.31711497934533e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "ohm"
+            },
+            {
+              "difference": -4.2127807546421534e-15,
+              "got": 0.04472135954999579,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.0447213595500",
+              "relative_difference": -9.420064141681832e-14,
+              "unit": "ohm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 60.0,
+              "name": "value",
+              "ok": true,
+              "reference": "60",
+              "relative_difference": 0.0,
+              "unit": "mm"
+            },
+            {
+              "difference": -7.142721425904596e-16,
+              "got": 0.004242640687119286,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.00424264068712",
+              "relative_difference": -1.6835555854609118e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": 8.326672684688674e-19,
+              "got": 0.04,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.04",
+              "relative_difference": 2.0816681711721685e-17,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2",
+              "relative_difference": 0.0,
+              "unit": "W"
+            },
+            {
+              "difference": -3.430191070220587e-14,
+              "got": 0.012806248474865698,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.0128062484749",
+              "relative_difference": -2.6785292171580893e-12,
+              "unit": "W"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 8.0,
+              "name": "value",
+              "ok": true,
+              "reference": "8",
+              "relative_difference": 0.0,
+              "unit": "m"
+            },
+            {
+              "difference": -3.2400662474537965e-13,
+              "got": 0.632455532033676,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.632455532034",
+              "relative_difference": -5.122994555891741e-13,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "no function for a Type A evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no function for a Type B evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": -4.440892098500626e-18,
+              "got": 0.12,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.12",
+              "relative_difference": -3.700743415417188e-17,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 5.0,
+              "name": "value",
+              "ok": true,
+              "reference": "5",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 15.0,
+              "name": "value",
+              "ok": true,
+              "reference": "15",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: Cannot convert from 'kilogram' ([mass]) to 'meter' ([length])",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no function for a Type B evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no function for a Type B evaluation in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no function for effective degrees of freedom in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no function for effective degrees of freedom in Pint or uncertainties",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no function that rounds to a number of significant digits; Python's round() on a quantity counts decimal places",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no function that rounds to a number of significant digits; Python's round() on a quantity counts decimal places",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no function that rounds to a number of significant digits; Python's round() on a quantity counts decimal places",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 32,
+        "unsupported": 11
+      },
+      "tool": "Pint + uncertainties",
+      "versions": {
+        "numpy": "2.5.5",
+        "pint": "0.26.2",
+        "uncertainties": "3.2.3"
+      }
+    },
+    {
+      "key": "ucon",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -3.1768649932928383e-15,
+              "got": 68.0388555,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": -4.6691922871819005e-17,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 25.0,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 0.0,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 37.0,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 0.0,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "has mean() and std() for arrays, but no function that returns the standard uncertainty of the mean",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no function for a Type B evaluation",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 20.0,
+              "name": "value",
+              "ok": true,
+              "reference": "20",
+              "relative_difference": 0.0,
+              "unit": "W"
+            },
+            {
+              "difference": -4.207229639519028e-14,
+              "got": 0.4472135954999579,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.447213595500",
+              "relative_difference": -9.407651470915598e-14,
+              "unit": "W"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no way to state a covariance between inputs",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "refused: Cannot add Numbers with different dimensions: Dimension(length) vs Dimension(time)",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.0321522242738866e-16,
+              "got": 1.8288000000000002,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": 1.1111943483562372e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 0.25,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 0.0,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.9103830456733704e-11,
+              "got": 249999.99999999997,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": -1.164153218269348e-16,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 233.14999999999998,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": -9.752248571444652e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "refused: Cannot add Numbers with different dimensions: Dimension(length) vs Dimension(mass)",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "refused: Cannot add Numbers with different dimensions: Dimension(voltage) vs Dimension(current)",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.0803805606847164e-17,
+              "got": 0.45720000000000005,
+              "name": "value",
+              "ok": true,
+              "reference": "0.4572",
+              "relative_difference": 1.1111943483562372e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "ohm"
+            },
+            {
+              "difference": -4.205841860738246e-15,
+              "got": 0.044721359549995794,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.0447213595500",
+              "relative_difference": -9.404548303224038e-14,
+              "unit": "ohm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no way to state a covariance between inputs",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": -0.0117157287525381,
+              "got": 0.0282842712474619,
+              "name": "combined_standard_uncertainty",
+              "ok": false,
+              "reference": "0.04",
+              "relative_difference": -0.2928932188134525,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "fail"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2",
+              "relative_difference": 0.0,
+              "unit": "W"
+            },
+            {
+              "difference": -3.4300175978729896e-14,
+              "got": 0.0128062484748657,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.0128062484749",
+              "relative_difference": -2.67839375801255e-12,
+              "unit": "W"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 8.0,
+              "name": "value",
+              "ok": true,
+              "reference": "8",
+              "relative_difference": 0.0,
+              "unit": "m"
+            },
+            {
+              "difference": -3.2400662474537965e-13,
+              "got": 0.632455532033676,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.632455532034",
+              "relative_difference": -5.122994555891741e-13,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "has mean() and std() for arrays, but no function that returns the standard uncertainty of the mean",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no function for a Type B evaluation",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": -4.440892098500626e-18,
+              "got": 0.12,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.12",
+              "relative_difference": -3.700743415417188e-17,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "no unit for a temperature difference in degrees Fahrenheit",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "no unit for a temperature difference in degrees Celsius",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: Dimension(mass) != Dimension(length)",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no function for a Type B evaluation",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no function for a Type B evaluation",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no function for effective degrees of freedom",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no function for effective degrees of freedom",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no function that rounds to a number of significant digits",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no function that rounds to a number of significant digits",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no function that rounds to a number of significant digits",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 1,
+        "pass": 27,
+        "unsupported": 15
+      },
+      "tool": "ucon",
+      "versions": {
+        "ucon": "2.4.2"
+      }
+    },
+    {
+      "key": "gtc",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -7.105427357601002e-16,
+              "got": 10.2,
+              "name": "mean",
+              "ok": true,
+              "reference": "10.2",
+              "relative_difference": -6.966105252550002e-17,
+              "unit": "mm"
+            },
+            {
+              "difference": -4.512337729375986e-14,
+              "got": 0.07071067811865488,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0707106781187",
+              "relative_difference": -6.381409214887252e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.87092837202556e-14,
+              "got": 0.02886751345948129,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0288675134595",
+              "relative_difference": -6.481085995336591e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 20.0,
+              "name": "value",
+              "ok": true,
+              "reference": "20",
+              "relative_difference": 0.0,
+              "unit": "W"
+            },
+            {
+              "difference": -4.201678524395902e-14,
+              "got": 0.447213595499958,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.447213595500",
+              "relative_difference": -9.395238800149362e-14,
+              "unit": "W"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 80.0,
+              "name": "value",
+              "ok": true,
+              "reference": "80",
+              "relative_difference": 0.0,
+              "unit": "mm"
+            },
+            {
+              "difference": 1.457167719820518e-19,
+              "got": 0.007,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.007",
+              "relative_difference": 2.0816681711721685e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "GTC has no units of measurement, so it cannot tell whether terms are of the same kind",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "GTC has no units of measurement, so it cannot tell whether terms are of the same kind",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "GTC has no units of measurement, so it cannot tell whether terms are of the same kind",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "GTC has no units of measurement, so it cannot tell whether terms are of the same kind",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "ohm"
+            },
+            {
+              "difference": -4.2127807546421534e-15,
+              "got": 0.04472135954999579,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.0447213595500",
+              "relative_difference": -9.420064141681832e-14,
+              "unit": "ohm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 60.0,
+              "name": "value",
+              "ok": true,
+              "reference": "60",
+              "relative_difference": 0.0,
+              "unit": "mm"
+            },
+            {
+              "difference": -7.142721425904596e-16,
+              "got": 0.004242640687119286,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.00424264068712",
+              "relative_difference": -1.6835555854609118e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 4.0,
+              "name": "value",
+              "ok": true,
+              "reference": "4",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": 8.326672684688674e-19,
+              "got": 0.04,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.04",
+              "relative_difference": 2.0816681711721685e-17,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "GTC has no units of measurement; this pair needs a unit conversion or a check of units on the way",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 8.0,
+              "name": "value",
+              "ok": true,
+              "reference": "8",
+              "relative_difference": 0.0,
+              "unit": "m"
+            },
+            {
+              "difference": -3.2400662474537965e-13,
+              "got": 0.632455532033676,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.632455532034",
+              "relative_difference": -5.122994555891741e-13,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.1316282072803005e-16,
+              "got": 5.01,
+              "name": "mean",
+              "ok": true,
+              "reference": "5.01",
+              "relative_difference": -4.254746920719163e-17,
+              "unit": "V"
+            },
+            {
+              "difference": 4.634102914476728e-14,
+              "got": 0.010801234497346341,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0108012344973",
+              "relative_difference": 4.290345622655559e-12,
+              "unit": "V"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 3.178200524751844e-14,
+              "got": 0.024494897427831782,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0244948974278",
+              "relative_difference": 1.2974949309829761e-12,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9",
+              "relative_difference": 0.0,
+              "unit": "m^2"
+            },
+            {
+              "difference": -4.440892098500626e-18,
+              "got": 0.12,
+              "name": "combined_standard_uncertainty",
+              "ok": true,
+              "reference": "0.12",
+              "relative_difference": -3.700743415417188e-17,
+              "unit": "m^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "GTC has no units of measurement, so no conversion",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no Type B function for a normal distribution stated as an interval with a coverage probability found in GTC",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no Type B function for a normal distribution stated as an interval with a coverage probability found in GTC",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 1.0722686856388464e-11,
+              "got": 12.835139760410723,
+              "name": "effective_degrees_of_freedom",
+              "ok": true,
+              "reference": "12.8351397604",
+              "relative_difference": 8.354164470784303e-13,
+              "unit": "1"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 4.6153299582510954e-11,
+              "got": 31.153846153846153,
+              "name": "effective_degrees_of_freedom",
+              "ok": true,
+              "reference": "31.1538461538",
+              "relative_difference": 1.4814639372185957e-12,
+              "unit": "1"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no function that rounds a plain number to a number of significant digits found in GTC",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no function that rounds a plain number to a number of significant digits found in GTC",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no function that rounds a plain number to a number of significant digits found in GTC",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 13,
+        "unsupported": 30
+      },
+      "tool": "GTC",
+      "versions": {
+        "GTC": "1.5.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      }
+    },
+    {
+      "key": "ucon-mcp",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -3.1768649932928383e-15,
+              "got": 68.0388555,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": -4.6691922871819005e-17,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 25.0,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 0.0,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 37.0,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 0.0,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "no tool for the task 'type_a'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no tool for the task 'type_b'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "no tool for the task 'add'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.0321522242738866e-16,
+              "got": 1.8288000000000002,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": 1.1111943483562372e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 0.25,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 0.0,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.9103830456733704e-11,
+              "got": 249999.99999999997,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": -1.164153218269348e-16,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 233.14999999999998,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": -9.752248571444652e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "no tool for the task 'add'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "no tool for the task 'add'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "no tool for the task 'add'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "no tool for the task 'type_a'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no tool for the task 'type_b'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "no unit for a temperature difference in degrees Fahrenheit",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "no unit for a temperature difference in degrees Celsius",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: Cannot convert 'kg' to 'm': mass is not compatible with length",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no tool for the task 'type_b'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no tool for the task 'type_b'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no tool for the task 'effective_dof'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no tool for the task 'effective_dof'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no tool for the task 'round'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no tool for the task 'round'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no tool for the task 'round'; the server's tools convert, and multiply or divide by factors",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 18,
+        "unsupported": 25
+      },
+      "tool": "ucon-mcp (server)",
+      "versions": {
+        "mcp": "1.30.0",
+        "ucon": "2.4.2",
+        "ucon-tools": "0.13.0"
+      }
+    },
+    {
+      "key": "unit-converter-mcp",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -3.1768649932928383e-15,
+              "got": 68.0388555,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": -4.6691922871819005e-17,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.000177801164682e-11,
+              "got": 25.000000000020002,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 8.000711204658728e-13,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 37.0,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 0.0,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "no tool for the task 'type_a'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no tool for the task 'type_b'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "no tool for the task 'add'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.0321522242738866e-16,
+              "got": 1.8288000000000002,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": 1.1111943483562372e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 0.25,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 0.0,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 250000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": 0.0,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 233.14999999999998,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": -9.752248571444652e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "no tool for the task 'add'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "no tool for the task 'add'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "no tool for the task 'add'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "no tool for the task 'type_a'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no tool for the task 'type_b'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "the temperature tool converts temperatures only, not temperature differences",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "the temperature tool converts temperatures only, not temperature differences",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: 1 validation error for call[convert_mass] to_unit Input should be 'carat', 'decagram', 'hectogram', 'gram', 'milligram', 'microgram', 'nanogram', 'picogram', 'femtogram', 'grain', 'ounce', 'troy ounce', 'pound', 'stone', 'short ton (US)', 'long ton (UK)', 'tonne', 'kilotonne', 'megatonne' or 'kilogram' [type=literal_error, input_value='meter', input_type=str] For further information visit https://",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no tool for the task 'type_b'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no tool for the task 'type_b'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no tool for the task 'effective_dof'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no tool for the task 'effective_dof'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no tool for the task 'round'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no tool for the task 'round'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no tool for the task 'round'; every tool of this server converts one value between two units",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 18,
+        "unsupported": 25
+      },
+      "tool": "unit-converter-mcp (server)",
+      "versions": {
+        "mcp": "1.30.0",
+        "unit-converter-mcp": "0.1.2"
+      }
+    },
+    {
+      "key": "mcp-units",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 1.1033989721909166e-14,
+              "got": 68.03885550000001,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": 1.6217188900111887e-16,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 25.0,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 0.0,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.684341886080802e-14,
+              "got": 37.00000000000006,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 1.5363086178596762e-15,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "no tool for the task 'type_a'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no tool for the task 'type_b'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "no tool for the task 'add'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.4087398742267396e-16,
+              "got": 1.8287999999999998,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": -1.31711497934533e-16,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.551115123125783e-17,
+              "got": 0.25000000000000006,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 2.220446049250313e-16,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 250000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": 0.0,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.684341886080802e-15,
+              "got": 233.15,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": 2.438062142861163e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "no tool for the task 'add'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "no tool for the task 'add'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "no tool for the task 'add'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "no tool for the task 'type_a'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no tool for the task 'type_b'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 5.0,
+              "name": "value",
+              "ok": true,
+              "reference": "5",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 15.0,
+              "name": "value",
+              "ok": true,
+              "reference": "15",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: {\"input_unit\":\"kilogram\",\"target_unit\":\"meter\",\"input_dimensionality\":\"[mass]\",\"target_dimensionality\":\"[length]\",\"error\":\"Cannot convert kilogram to meter: incompatible dimensions\"}",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no tool for the task 'type_b'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no tool for the task 'type_b'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no tool for the task 'effective_dof'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no tool for the task 'effective_dof'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no tool for the task 'round'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no tool for the task 'round'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no tool for the task 'round'; the server converts, parses and simplifies units",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 20,
+        "unsupported": 23
+      },
+      "tool": "mcp-units (server)",
+      "versions": {
+        "mcp": "1.30.0",
+        "mcp-units": "0.1.0",
+        "pint": "0.26.2"
+      }
+    },
+    {
+      "key": "mcp-gnu-units",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.4210854715202005e-15,
+              "got": 25.4,
+              "name": "value",
+              "ok": true,
+              "reference": "25.4",
+              "relative_difference": -5.594824691024411e-17,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -3.1768649932928383e-15,
+              "got": 68.0388555,
+              "name": "value",
+              "ok": true,
+              "reference": "68.0388555",
+              "relative_difference": -4.6691922871819005e-17,
+              "unit": "kg"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 25.0,
+              "name": "value",
+              "ok": true,
+              "reference": "25",
+              "relative_difference": 0.0,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 9000000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "9000000",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.2737367544323207e-14,
+              "got": 298.15,
+              "name": "value",
+              "ok": true,
+              "reference": "298.15",
+              "relative_difference": -7.626150442503172e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 37.0,
+              "name": "value",
+              "ok": true,
+              "reference": "37",
+              "relative_difference": 0.0,
+              "unit": "degC"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "no tool for the task 'type_a'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "no tool for the task 'type_b'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "no tool for the task 'add'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8829382497642655e-17,
+              "got": 1.8288,
+              "name": "value",
+              "ok": true,
+              "reference": "1.8288",
+              "relative_difference": -1.0296031549454644e-17,
+              "unit": "m"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.8462742445990442e-17,
+              "got": 42.1648128,
+              "name": "value",
+              "ok": true,
+              "reference": "42.1648128",
+              "relative_difference": -4.378708505967906e-19,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.7564616427989677e-15,
+              "got": 26.8224,
+              "name": "value",
+              "ok": true,
+              "reference": "26.8224",
+              "relative_difference": -6.548487990630845e-17,
+              "unit": "m/s"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -4.263256414560601e-16,
+              "got": 18.52,
+              "name": "value",
+              "ok": true,
+              "reference": "18.52",
+              "relative_difference": -2.301974305918251e-17,
+              "unit": "km"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 0.25,
+              "name": "value",
+              "ok": true,
+              "reference": "0.25",
+              "relative_difference": 0.0,
+              "unit": "m^3"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 2.842170943040401e-15,
+              "got": 101.325,
+              "name": "value",
+              "ok": true,
+              "reference": "101.325",
+              "relative_difference": 2.805004631670763e-17,
+              "unit": "kPa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 250000.0,
+              "name": "value",
+              "ok": true,
+              "reference": "250000",
+              "relative_difference": 0.0,
+              "unit": "Pa"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 2092.0,
+              "name": "value",
+              "ok": true,
+              "reference": "2092",
+              "relative_difference": 0.0,
+              "unit": "J"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -6.366462912410498e-14,
+              "got": 1290.32,
+              "name": "value",
+              "ok": true,
+              "reference": "1290.32",
+              "relative_difference": -4.934018625155386e-17,
+              "unit": "mm^2"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 5.684341886080802e-15,
+              "got": 233.15,
+              "name": "value",
+              "ok": true,
+              "reference": "233.15",
+              "relative_difference": 2.438062142861163e-17,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 1.5,
+              "name": "value",
+              "ok": true,
+              "reference": "1.5",
+              "relative_difference": 0.0,
+              "unit": "h"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "no tool for the task 'add'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "no tool for the task 'add'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "no tool for the task 'add'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "no tool for the task 'type_a'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "no tool for the task 'type_b'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "no tool for the task 'propagate'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 5.0,
+              "name": "value",
+              "ok": true,
+              "reference": "5",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 0.0,
+              "got": 15.0,
+              "name": "value",
+              "ok": true,
+              "reference": "15",
+              "relative_difference": 0.0,
+              "unit": "K"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "refused: Error executing tool convert: cannot convert '5 kg' to 'm': non-conformable",
+          "outputs": [],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "no tool for the task 'type_b'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "no tool for the task 'type_b'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "no tool for the task 'effective_dof'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "no tool for the task 'effective_dof'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no tool for the task 'round'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no tool for the task 'round'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no tool for the task 'round'; the server converts and looks up units",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 20,
+        "unsupported": 23
+      },
+      "tool": "mcp-gnu-units (server)",
+      "versions": {
+        "GNU units data": "3.26",
+        "mcp": "1.30.0",
+        "mcp-gnu-units": "0.1.1"
+      }
+    },
+    {
+      "key": "measurement-uncertainty-mcp",
+      "results": [
+        {
+          "category": "unit-conversion",
+          "id": "conv-inch-mm",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-pound-kg",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kmh-ms",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-kwh-j",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-k",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-degc",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-five-readings",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -7.105427357601002e-16,
+              "got": 10.2,
+              "name": "mean",
+              "ok": true,
+              "reference": "10.2",
+              "relative_difference": -6.966105252550002e-17,
+              "unit": "mm"
+            },
+            {
+              "difference": -4.512337729375986e-14,
+              "got": 0.07071067811865488,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0707106781187",
+              "relative_difference": -6.381409214887252e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-rectangular-half-width",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -1.87092837202556e-14,
+              "got": 0.02886751345948129,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0288675134595",
+              "relative_difference": -6.481085995336591e-13,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-uncorrelated",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-sum-with-covariance",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-time",
+          "note": "no tool for the task 'add'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-foot-m",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mile-km",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-mph-ms",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-nautical-mile-km",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-litre-m3",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-atm-kpa",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-bar-pa",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-calth-j",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-sqin-mm2",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-k",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-min-h",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-length-mass",
+          "note": "no tool for the task 'add'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-voltage-current",
+          "note": "no tool for the task 'add'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-add-foot-inch",
+          "note": "no tool for the task 'add'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-quotient-uncorrelated",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-difference-with-covariance",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-same-variable",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-product-mixed-units",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "combined",
+          "id": "comb-linear-combination",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-a",
+          "id": "typea-mean-four-readings",
+          "note": "",
+          "outputs": [
+            {
+              "difference": -2.1316282072803005e-16,
+              "got": 5.01,
+              "name": "mean",
+              "ok": true,
+              "reference": "5.01",
+              "relative_difference": -4.254746920719163e-17,
+              "unit": "V"
+            },
+            {
+              "difference": 4.634102914476728e-14,
+              "got": 0.010801234497346341,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0108012344973",
+              "relative_difference": 4.290345622655559e-12,
+              "unit": "V"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-triangular-half-width",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 3.178200524751844e-14,
+              "got": 0.024494897427831782,
+              "name": "standard_uncertainty",
+              "ok": true,
+              "reference": "0.0244948974278",
+              "relative_difference": 1.2974949309829761e-12,
+              "unit": "mm"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "combined",
+          "id": "comb-square-as-power",
+          "note": "no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degf-interval-k",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "unit-conversion",
+          "id": "conv-degc-interval-k",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "dimensional-safety",
+          "id": "dim-convert-mass-length",
+          "note": "no tool for the task 'convert'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-9973-limits",
+          "note": "type_b_normal takes a coverage factor, not the coverage probability given in the pair",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "type-b",
+          "id": "typeb-normal-95-interval",
+          "note": "type_b_normal takes a coverage factor, not the coverage probability given in the pair",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-two",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 1.0722686856388464e-11,
+              "got": 12.835139760410723,
+              "name": "effective_degrees_of_freedom",
+              "ok": true,
+              "reference": "12.8351397604",
+              "relative_difference": 8.354164470784303e-13,
+              "unit": "1"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "degrees-of-freedom",
+          "id": "dof-welch-satterthwaite-three",
+          "note": "",
+          "outputs": [
+            {
+              "difference": 4.6153299582510954e-11,
+              "got": 31.153846153846153,
+              "name": "effective_degrees_of_freedom",
+              "ok": true,
+              "reference": "31.1538461538",
+              "relative_difference": 1.4814639372185957e-12,
+              "unit": "1"
+            }
+          ],
+          "verdict": "pass"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-odd-goes-up",
+          "note": "no tool for the task 'round'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-half-even-stays",
+          "note": "no tool for the task 'round'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        },
+        {
+          "category": "reporting",
+          "id": "round-above-half-goes-up",
+          "note": "no tool for the task 'round'; the server has no units",
+          "outputs": [],
+          "verdict": "unsupported"
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "fail": 0,
+        "pass": 6,
+        "unsupported": 37
+      },
+      "tool": "measurement-uncertainty-mcp (server)",
+      "versions": {
+        "mcp": "1.30.0",
+        "measurement-uncertainty-mcp": "0.1.0",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      },
+      "workaround": [
+        "mcp<2"
+      ]
+    }
+  ],
+  "run_at": "2026-12-01T09:27Z"
+}

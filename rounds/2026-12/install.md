@@ -1,0 +1,9 @@
+- **Pint + uncertainties**: installed, started. numpy 2.5.5, pint 0.26.2, uncertainties 3.2.3
+- **ucon**: installed, started. ucon 2.4.2
+- **GTC**: installed, started. GTC 1.5.1, numpy 2.5.5, scipy 1.18.1
+- **ucon-mcp**: installed, started. mcp 1.30.0, ucon 2.4.2, ucon-tools 0.13.0
+- **unit-converter-mcp**: installed, started. mcp 1.30.0, unit-converter-mcp 0.1.2
+- **mcp-units**: installed, started. mcp 1.30.0, mcp-units 0.1.0, pint 0.26.2
+- **mcp-gnu-units**: installed, started. mcp 1.30.0, mcp-gnu-units 0.1.1
+- **measurement-uncertainty-mcp**: installed (mcp 2.3.0, measurement-uncertainty-mcp 0.1.0, numpy 2.5.5, scipy 1.18.1), did not start. The server's own last words: `AttributeError: 'Server' object has no attribute 'list_tools'`
+- **measurement-uncertainty-mcp (with the workaround `mcp<2`)**: installed, started. mcp 1.30.0, measurement-uncertainty-mcp 0.1.0, numpy 2.5.5, scipy 1.18.1

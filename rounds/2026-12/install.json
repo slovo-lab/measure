@@ -1,0 +1,152 @@
+{
+  "client": "mcp==1.30.0",
+  "commits": {
+    "mcp-units": "913fee989cbf66659d1197aea707fb102f7d5c0e",
+    "measurement-uncertainty-mcp": "fe254e0e32023606841547e7be234797385884b4"
+  },
+  "pairs": 43,
+  "pairs_commit": "cb2c68fcac30624f426d369939225c940d7d6be7",
+  "python": "3.13.18",
+  "run_at": "2026-12-01T09:26Z",
+  "tools": [
+    {
+      "detail": "",
+      "installed": true,
+      "key": "pint",
+      "name": "Pint + uncertainties",
+      "pip": [
+        "pint",
+        "uncertainties",
+        "numpy"
+      ],
+      "started": true,
+      "versions": {
+        "numpy": "2.5.5",
+        "pint": "0.26.2",
+        "uncertainties": "3.2.3"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "ucon",
+      "name": "ucon",
+      "pip": [
+        "ucon"
+      ],
+      "started": true,
+      "versions": {
+        "ucon": "2.4.2"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "gtc",
+      "name": "GTC",
+      "pip": [
+        "GTC"
+      ],
+      "started": true,
+      "versions": {
+        "GTC": "1.5.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "ucon-mcp",
+      "name": "ucon-mcp",
+      "pip": [
+        "ucon-tools[mcp]"
+      ],
+      "started": true,
+      "versions": {
+        "mcp": "1.30.0",
+        "ucon": "2.4.2",
+        "ucon-tools": "0.13.0"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "unit-converter-mcp",
+      "name": "unit-converter-mcp",
+      "pip": [
+        "unit-converter-mcp"
+      ],
+      "started": true,
+      "versions": {
+        "mcp": "1.30.0",
+        "unit-converter-mcp": "0.1.2"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "mcp-units",
+      "name": "mcp-units",
+      "pip": [
+        "mcp-units @ git+https://github.com/quantumleeps/mcp-units@913fee989cbf66659d1197aea707fb102f7d5c0e"
+      ],
+      "started": true,
+      "versions": {
+        "mcp": "1.30.0",
+        "mcp-units": "0.1.0",
+        "pint": "0.26.2"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "mcp-gnu-units",
+      "name": "mcp-gnu-units",
+      "pip": [
+        "mcp-gnu-units"
+      ],
+      "started": true,
+      "versions": {
+        "mcp": "1.30.0",
+        "mcp-gnu-units": "0.1.1"
+      }
+    },
+    {
+      "detail": "The server's own last words: `AttributeError: 'Server' object has no attribute 'list_tools'`",
+      "installed": true,
+      "key": "measurement-uncertainty-mcp",
+      "name": "measurement-uncertainty-mcp",
+      "pip": [
+        "measurement-uncertainty-mcp @ git+https://github.com/kyb8801/measurement-uncertainty-mcp@fe254e0e32023606841547e7be234797385884b4"
+      ],
+      "started": false,
+      "versions": {
+        "mcp": "2.3.0",
+        "measurement-uncertainty-mcp": "0.1.0",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      }
+    },
+    {
+      "detail": "",
+      "installed": true,
+      "key": "measurement-uncertainty-mcp",
+      "name": "measurement-uncertainty-mcp",
+      "pip": [
+        "measurement-uncertainty-mcp @ git+https://github.com/kyb8801/measurement-uncertainty-mcp@fe254e0e32023606841547e7be234797385884b4",
+        "mcp<2"
+      ],
+      "started": true,
+      "versions": {
+        "mcp": "1.30.0",
+        "measurement-uncertainty-mcp": "0.1.0",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      },
+      "workaround": [
+        "mcp<2"
+      ]
+    }
+  ]
+}
