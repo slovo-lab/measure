@@ -73,3 +73,35 @@ The last row stays a candidate: a tool that does not track correlation cannot be
 ## Check made the same day (not a result)
 
 The eight tools announced for the round of 1 December were installed once into empty environments with `tools/round.py --no-questions`, in 71 seconds, in the session's scratch space. All eight installed; seven started; measurement-uncertainty-mcp again resolved `mcp` 2.3.0 and did not start, and started in the second environment with `mcp<2`, the workaround the announcement names in advance. The newest versions on the package index were the same as on 25 November, and both repository servers were still at the commits tested in round 0 (`913fee9`, `fe254e0`). No question was put to any tool, and nothing from this check is part of the round.
+
+## Dated note, 2 December 2026: the SP 811 paragraphs read
+
+Written by Claude (AI) in the scheduled session of 2 December, while the round's report waits for the owner's reading. Docs only; `bench/`, `pairs/` and `tools/` unchanged.
+
+**Read** through the fetch tool, as raw page text: [NIST SP 811, Appendix B, sections B.1 to B.7](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors) (page updated 18 August 2025). The temperature rows of [B.8](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8) came back only as a model's summary (the verbatim text was cut off before the letters C and D); they agree with what the published pairs `temp-*` already cite from the same rows, read on 24 November.
+
+**What each item cites:**
+
+| Relation | Paragraph |
+|---|---|
+| There and back | **SP 811, B.3** ("Use of conversion factors"): every entry of B.8 and B.9 is a "To convert from / to / Multiply by" row, worked as a multiplication; Note 2 of B.3 says the reverse conversion divides by the same factor. So going there by the factor and back by dividing returns the start, up to floating point. B.2 says a factor in bold is exact; 1 in = 25.4 mm is one (B.6 for the yard, from which the inch follows) |
+| There and back with an offset | **SP 811, B.8**, rows "degree Fahrenheit (temperature)" to degree Celsius and to kelvin, which give formulas instead of factors: t/°C = (t/°F − 32)/1.8 and T/K = (t/°F + 459.67)/1.8. The way back is the same formula solved for t/°F |
+| Square two ways | **Not settled.** The candidates are SP 811 §7.1 (value and numerical value of a quantity) and §7.11 (quantity equations), found in the [extended contents](https://www.nist.gov/pml/special-publication-811/special-publication-811-extended-contents). The pages of chapters 6, 7 and 9 met a permission request nobody answered in this unattended session; not retried. To read in the build week before the item is written |
+
+B.7.2 says a converted value should be rounded to the precision of the value it came from. A round trip compares the tool's unrounded numbers, so this does not apply to the items; it is the rule behind the existing rounding pairs.
+
+**The tolerance, checked by arithmetic (plain Python floats, no tool under test).** 200 000 random values each:
+
+| Round trip | Largest relative difference from the start |
+|---|---|
+| inches to millimetres (× 25.4) and back | 1.8e-16 |
+| inches to metres (× 0.0254) and back | 1.8e-16 |
+| °F to °C and back, start between −500 and 1000 °F | 8.6e-14 |
+| °F to K and back, start between −459.67 and 1000 °F | 5.0e-14 |
+
+For a pure factor the earlier reasoning holds (a few times 1e-16). **With an offset it does not, near the zero of the scale:** the arithmetic is done on numbers of the size of the offset (32 or 459.67), so the absolute error is about 1e-15 whatever the start, and relative to a start near 0 °F it grows without bound (0.001 °F comes back with a relative difference of 1.2e-12; 1e-6 °F with 4.6e-9). A tool doing honest double-precision arithmetic would then "fail" a relative 1e-12 test. Decided:
+
+1. Offset round trips start well away from zero on every scale involved. The planned 98.6 °F is fine: back to 98.6 exactly in plain Python.
+2. The derivation of such an item states the bound: about (|x| + offset) / |x| times a few units in the last place; for 98.6 °F and 459.67 that is about 6 × 2.2e-16, far inside 1e-12.
+3. No item is written with a start near 0 °F, 0 °C or 0 K, because there a failure would measure floating point, not the tool.
+
