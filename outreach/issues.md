@@ -60,3 +60,10 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 3 December 2026, about 09:00: **letter to the Centro Español de Metrología sent** (cem@cem.es, in Spanish, text as in `outreach/2026-12-03-letters.md`, Gmail thread 1a23ae921f6272af) after the owner's yes. Mathmet (to the chair) not sent: the send was refused by a safety check in this session; waiting for the owner. TraCIM: the PTB contact page has no form, only one named person (Alex Knaak, Metrology for the digital transformation) with an e-mail address; waiting for the owner's yes to that recipient.
 
 3 December 2026, 09:06: **the other two letters sent** after the owner named both recipients: Mathmet chair Francesca Pennecchi (f.pennecchi@inrim.it, Gmail thread 1a23aefa5b3b4341, text as drafted) and Alex Knaak, PTB (alexander.knaak@ptb.de, thread 1a23aefa7a0267d4; the TraCIM text, with "Dear Dr Knaak" and one opening sentence saying where his name was found and asking him to pass it to the TraCIM team if it is not his field). Promised in the Mathmet letter: fill in the Mathmet software risk assessment for Measure and publish it with the round of 4 January.
+
+3 December 2026, read at 13:30 (chat session):
+- **convert-units 375 closed as completed via pull request 376** (Ben Ng, 03:17 UTC). The second outside report closed by a fix.
+- **mathjs 3849:** gwhitney (02:19 UTC) thanked us and says they will try to put in the exact rational value for psi when the issue is resolved. No reply needed.
+- **PTB:** Dr Alex Knaak forwarded the letter to the TraCIM team (08:28 UTC); they are at a conference this week and will answer directly at the beginning of next week.
+- **CEM:** acknowledgement of receipt from its citizens' office (reference 26CONS0591, 10:43 UTC); an answer is to follow.
+- Mathmet (Pennecchi): no answer yet.
