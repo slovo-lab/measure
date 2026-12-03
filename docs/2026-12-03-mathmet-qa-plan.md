@@ -63,7 +63,7 @@ M = mandatory at SWIL 2, R = recommended.
 
 ## 4a. Progress (3 December 2026, evening)
 
-The owner accepted SWIL 2 on 3 December. Closed the same day: user and functional requirements with a traceability table ([`REQUIREMENTS.md`](../REQUIREMENTS.md), DRAFT until the owner approves it), design and coding rules ([`DESIGN.md`](../DESIGN.md)), `bench.__version__` in every report, the code commit in round results (`tools/round.py`), a test for `tools/code_usability.py`. Left: approval of `REQUIREMENTS.md`, and a tag per round: pushing the tag `round-2026-12` (at 95a12d3, the merged report) from this workspace was refused by the session's proxy (HTTP 403) on 3 December, so it waits for the owner, who can create it on GitHub (Releases, "Create a new release", tag `round-2026-12`, target 95a12d3).
+The owner accepted SWIL 2 on 3 December. Closed the same day: user and functional requirements with a traceability table ([`REQUIREMENTS.md`](../REQUIREMENTS.md), DRAFT until the owner approves it), design and coding rules ([`DESIGN.md`](../DESIGN.md)), `bench.__version__` in every report, the code commit in round results (`tools/round.py`), a test for `tools/code_usability.py`. `REQUIREMENTS.md` approved by the owner at 16:37 the same day. Left: a tag per round: pushing the tag `round-2026-12` (at 95a12d3, the merged report) from this workspace was refused by the session's proxy (HTTP 403) on 3 December, so it waits for the owner, who can create it on GitHub (Releases, "Create a new release", tag `round-2026-12`, target 95a12d3).
 
 ## 5. What this means
 

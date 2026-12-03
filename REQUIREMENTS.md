@@ -2,7 +2,7 @@
 
 *Русская версия: [REQUIREMENTS.ru.md](REQUIREMENTS.ru.md)*
 
-Written by Claude (an AI) on 3 December 2026, following section 4 to 9 of the Mathmet Software Quality Assurance Plan (v1.0.0) at software integrity level 2, accepted by the owner on 3 December 2026 ([`docs/2026-12-03-mathmet-qa-plan.md`](docs/2026-12-03-mathmet-qa-plan.md)). Nothing here is new: every requirement restates a rule already in this repository, and the table says where. **Status: DRAFT** until the owner, as the customer's proxy, approves it (Q4.4).
+Written by Claude (an AI) on 3 December 2026, following section 4 to 9 of the Mathmet Software Quality Assurance Plan (v1.0.0) at software integrity level 2, accepted by the owner on 3 December 2026 ([`docs/2026-12-03-mathmet-qa-plan.md`](docs/2026-12-03-mathmet-qa-plan.md)). Nothing here is new: every requirement restates a rule already in this repository, and the table says where. **Status: ISSUED.** Approved by the owner, Anton Krugovov, as the customer's proxy (Q4.4), in a chat session on 3 December 2026 at 16:37 Madrid time ("Я все утверждаю", "I approve everything").
 
 ## User requirements (what the people Measure serves need)
 
@@ -60,4 +60,4 @@ Evidence so far, 3 December 2026: two tools changed after our reports (mcp-simpl
 
 | Version | Date | Author | Change | Approved by |
 |---|---|---|---|---|
-| 0.1 | 3 December 2026 | Claude (AI) | First draft | — (waiting for Anton Krugovov) |
+| 0.1 | 3 December 2026 | Claude (AI) | First draft | Anton Krugovov, 3 December 2026 |
