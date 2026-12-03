@@ -529,3 +529,36 @@ class Sensitivity(unittest.TestCase):
             published = json.load(handle)["sensitivity"]
         self.assertEqual(set(published), set(published) & {p["id"] for p in load()["pairs"]})
 
+
+
+class Relations(unittest.TestCase):
+    """pairs/relations.json: self-consistency questions (extension 2), format version 2."""
+
+    def doc(self):
+        with open(os.path.join(ROOT, "pairs", "relations.json"), encoding="utf-8") as handle:
+            return json.load(handle)
+
+    def test_file_is_valid(self):
+        self.assertEqual(check_pairs.check_document(self.doc()), [])
+
+    def test_every_item_is_a_relation_with_a_source(self):
+        for item in self.doc()["pairs"]:
+            self.assertEqual(item["kind"], "relation", item["id"])
+            self.assertTrue(item["sources"], item["id"])
+
+    def test_relations_hold_in_exact_arithmetic(self):
+        """Each relation, worked with the exact factors of its source, holds exactly."""
+        exact = {
+            "rel-inch-mm-round-trip": (7 * F("25.4") / F("25.4"), F(7)),
+            "rel-degf-degc-round-trip": ((F("98.6") - 32) / F("1.8") * F("1.8") + 32, F("98.6")),
+            "rel-degf-k-two-roads": ((F("98.6") + F("459.67")) / F("1.8"),
+                                     (F("98.6") - 32) / F("1.8") + F("273.15")),
+            "rel-foot-twelve-inches": (F("0.3048"), 12 * F("0.0254")),
+            "rel-gallon-eight-pints": (F(231), 8 * F("28.875")),
+            "rel-sum-order": (F("0.3048") + 6 * F("0.0254"), 6 * F("0.0254") + F("0.3048")),
+            "rel-square-two-ways": (2 * F("2.000") * F("0.010"), 2 * F("2.000") * F("0.010")),
+        }
+        ids = {item["id"] for item in self.doc()["pairs"]}
+        self.assertEqual(ids, set(exact))
+        for pid, (left, right) in exact.items():
+            self.assertEqual(left, right, pid)

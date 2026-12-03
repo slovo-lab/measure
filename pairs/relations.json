@@ -1,0 +1,452 @@
+{
+  "format_version": 2,
+  "pairs": [
+    {
+      "id": "rel-inch-mm-round-trip",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 7 inches to millimetres, then convert the result back to inches. The second result must be 7.",
+      "calls": [
+        {
+          "name": "there",
+          "task": "convert",
+          "inputs": {
+            "value": "7",
+            "unit": "in",
+            "to_unit": "mm"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "name": "back",
+          "task": "convert",
+          "inputs": {
+            "value": {
+              "from": "there.value"
+            },
+            "unit": "mm",
+            "to_unit": "in"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "in"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "back.value",
+        "right": "7",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Special Publication 811 (2008 edition), Guide for the Use of the International System of Units (SI)",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "locator": "Appendix B.8, row 'inch (in)' to metre: 2.54 E-02, printed in bold (exact). One exact factor relates the two units, so converting there and back is multiplying and dividing by the same number",
+          "checked": "2026-11-24"
+        }
+      ],
+      "derivation": "7 in x 25.4 = 177.8 mm; 177.8 mm / 25.4 = 7 in. The relation holds for any exact factor; it needs no knowledge of the factor's value, only that the tool uses the same one in both directions."
+    },
+    {
+      "id": "rel-degf-degc-round-trip",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert a temperature of 98.6 °F to °C, then convert the result back to °F. The second result must be 98.6.",
+      "calls": [
+        {
+          "name": "there",
+          "task": "convert",
+          "inputs": {
+            "value": "98.6",
+            "unit": "degF",
+            "to_unit": "degC"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "degC"
+            }
+          ]
+        },
+        {
+          "name": "back",
+          "task": "convert",
+          "inputs": {
+            "value": {
+              "from": "there.value"
+            },
+            "unit": "degC",
+            "to_unit": "degF"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "degF"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "back.value",
+        "right": "98.6",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Special Publication 811 (2008 edition), Guide for the Use of the International System of Units (SI)",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "locator": "Appendix B.8 (and B.9), row 'degree Fahrenheit (temperature)' to degree Celsius: t/°C = (t/°F − 32)/1.8. The way back is the same formula solved for t/°F",
+          "checked": "2026-12-02"
+        }
+      ],
+      "derivation": "(98.6 − 32)/1.8 = 37 °C; 37 × 1.8 + 32 = 98.6 °F. A largest relative difference of 8.6e-14 was measured on 30 November for starts between −500 and 1000 °F in double precision (docs/2026-11-30-self-consistency-prior-art.md); at 98.6 °F it is far smaller, so 1e-12 leaves room for honest arithmetic."
+    },
+    {
+      "id": "rel-degf-k-two-roads",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert a temperature of 98.6 °F to kelvin directly, and also by way of °C (°F to °C, then °C to K). The two results must be the same.",
+      "calls": [
+        {
+          "name": "direct",
+          "task": "convert",
+          "inputs": {
+            "value": "98.6",
+            "unit": "degF",
+            "to_unit": "K"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "K"
+            }
+          ]
+        },
+        {
+          "name": "first",
+          "task": "convert",
+          "inputs": {
+            "value": "98.6",
+            "unit": "degF",
+            "to_unit": "degC"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "degC"
+            }
+          ]
+        },
+        {
+          "name": "second",
+          "task": "convert",
+          "inputs": {
+            "value": {
+              "from": "first.value"
+            },
+            "unit": "degC",
+            "to_unit": "K"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "K"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "direct.value",
+        "right": "second.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Special Publication 811 (2008 edition), Guide for the Use of the International System of Units (SI)",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "locator": "Appendix B.8, rows 'degree Fahrenheit (temperature)' to kelvin, T/K = (t/°F + 459.67)/1.8, and to degree Celsius, t/°C = (t/°F − 32)/1.8; row 'degree Celsius (temperature)' to kelvin, T/K = t/°C + 273.15",
+          "checked": "2026-12-02"
+        }
+      ],
+      "derivation": "(98.6 + 459.67)/1.8 = 310.15 K; (98.6 − 32)/1.8 + 273.15 = 37 + 273.15 = 310.15 K. The two formulas agree exactly because 459.67 = 32 + 1.8 × 273.15."
+    },
+    {
+      "id": "rel-foot-twelve-inches",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 1 foot to metres, and 1 inch to metres. The first result must be 12 times the second.",
+      "calls": [
+        {
+          "name": "foot",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "ft",
+            "to_unit": "m"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "name": "inch",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "in",
+            "to_unit": "m"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "foot.value",
+        "right": "12 * inch.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Special Publication 811 (2008 edition), Guide for the Use of the International System of Units (SI)",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "locator": "Appendix B.8, rows 'foot (ft)' to metre, 3.048 E-01, and 'inch (in)' to metre, 2.54 E-02, both in bold (exact); 0.3048 = 12 × 0.0254",
+          "checked": "2026-12-02"
+        }
+      ],
+      "derivation": "1 ft = 0.3048 m and 1 in = 0.0254 m exactly; 12 × 0.0254 = 0.3048."
+    },
+    {
+      "id": "rel-gallon-eight-pints",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 1 US gallon to litres, and 1 US liquid pint to litres. The first result must be 8 times the second.",
+      "calls": [
+        {
+          "name": "gallon",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "gal",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        },
+        {
+          "name": "pint",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "pt",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "gallon.value",
+        "right": "8 * pint.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Handbook 44 (2026 edition), Appendix C, General Tables of Units of Measurement",
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition",
+          "locator": "Appendix C, page C-6, US liquid measure: 4 quarts = 1 gallon = 231 cubic inches = 8 pints (table of definitions)",
+          "checked": "2026-11-30"
+        }
+      ],
+      "derivation": "1 gal = 231 in³ and 1 pt = 28.875 in³; 231 / 28.875 = 8. Whatever value a tool uses for the gallon in litres, its pint must be an eighth of it."
+    },
+    {
+      "id": "rel-sum-order",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Add 1 foot and 6 inches, and separately add 6 inches and 1 foot, each result in metres. The two results must be the same.",
+      "calls": [
+        {
+          "name": "forward",
+          "task": "add",
+          "inputs": {
+            "terms": [
+              {
+                "value": "1",
+                "unit": "ft"
+              },
+              {
+                "value": "6",
+                "unit": "in"
+              }
+            ]
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "name": "backward",
+          "task": "add",
+          "inputs": {
+            "terms": [
+              {
+                "value": "6",
+                "unit": "in"
+              },
+              {
+                "value": "1",
+                "unit": "ft"
+              }
+            ]
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "forward.value",
+        "right": "backward.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Special Publication 811 (2008 edition), Guide for the Use of the International System of Units (SI)",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "locator": "Section 7.1: the value of a quantity is the product of a number and a unit, so a sum of two lengths is a length whatever the order of the terms (addition of real numbers is commutative); Appendix B.8 for the exact factors of ft and in",
+          "checked": "2026-12-03"
+        }
+      ],
+      "derivation": "0.3048 + 6 × 0.0254 = 0.4572 m in either order. The pair dim-add-foot-inch already asks the forward sum against a reference; this asks only that the order does not matter."
+    },
+    {
+      "id": "rel-square-two-ways",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "The side of a square is s = 2.000 m with standard uncertainty 0.010 m. Compute the area once as s * s and once as s ** 2. The two combined standard uncertainties must be the same.",
+      "calls": [
+        {
+          "name": "product",
+          "task": "propagate",
+          "inputs": {
+            "model": "s * s",
+            "variables": {
+              "s": {
+                "value": "2.000",
+                "standard_uncertainty": "0.010",
+                "unit": "m"
+              }
+            },
+            "covariances": []
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m^2"
+            },
+            {
+              "name": "combined_standard_uncertainty",
+              "unit": "m^2"
+            }
+          ]
+        },
+        {
+          "name": "power",
+          "task": "propagate",
+          "inputs": {
+            "model": "s ** 2",
+            "variables": {
+              "s": {
+                "value": "2.000",
+                "standard_uncertainty": "0.010",
+                "unit": "m"
+              }
+            },
+            "covariances": []
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "m^2"
+            },
+            {
+              "name": "combined_standard_uncertainty",
+              "unit": "m^2"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "product.combined_standard_uncertainty",
+        "right": "power.combined_standard_uncertainty",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-9"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Technical Note 1297 (1994 edition), Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+          "locator": "Appendix A, A.3, equation (A-3) (law of propagation of uncertainty)",
+          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
+          "checked": "2026-11-24"
+        }
+      ],
+      "derivation": "s * s and s ** 2 are the same function of the one measured quantity s, so the cited equation gives the same combined standard uncertainty for both (0.04 m^2; see the pair comb-square-same-variable). The relation says nothing about which value is right; it says the tool must not give two different answers to one question."
+    }
+  ]
+}
