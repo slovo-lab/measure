@@ -1,0 +1,431 @@
+{
+ "ucon-mcp": {
+  "server": "ucon",
+  "version": "0.13.0",
+  "protocol": "2025-11-25",
+  "tools": 27,
+  "tools_with_output_schema": [
+   "call_formula",
+   "check_dimensions",
+   "compute",
+   "convert",
+   "declare_computation",
+   "decompose",
+   "define",
+   "define_constant",
+   "define_conversion",
+   "define_quantity_kind",
+   "define_unit",
+   "discover",
+   "extend_basis",
+   "list_constants",
+   "list_dimensions",
+   "list_extended_bases",
+   "list_formulas",
+   "list_kind_formulas",
+   "list_quantity_kinds",
+   "list_scales",
+   "list_units",
+   "reset_session",
+   "validate_result"
+  ],
+  "tools_without_output_schema": [
+   "check_compatibility",
+   "diff_systems",
+   "restrict_system",
+   "system"
+  ],
+  "ordinary_call": {
+   "tool": "convert",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "in",
+    "to_unit": "mm"
+   },
+   "asks": "1 in in mm"
+  },
+  "failing_call": {
+   "tool": "convert",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "furlongzz",
+    "to_unit": "mm"
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [
+    "result.quantity"
+   ],
+   "unit_fields": [
+    "result.unit"
+   ],
+   "status_fields": {},
+   "json_in_text_only": null,
+   "text": "{\n  \"quantity\": 25.4,\n  \"unit\": \"mm\",\n  \"dimension\": \"length\",\n  \"kind\": null,\n  \"aspects\": [],\n  \"uncertainty\": null,\n  \"source_scalable\": null,\n  \"target_scalable\": null\n}"
+  },
+  "failing": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {
+    "result.error": "Unknown unit: 'furlongzz'"
+   },
+   "json_in_text_only": null,
+   "text": "{\n  \"error\": \"Unknown unit: 'furlongzz'\",\n  \"error_type\": \"unknown_unit\",\n  \"parameter\": \"from_unit\",\n  \"step\": null,\n  \"got\": null,\n  \"expected\": null,\n  \"likely_fix\": \"furlong (fur)\",\n  \"hints\": [\n    \"Other similar units: fluid_ounce (floz)\",\n    \"For scaled variants, combine with a prefix: km, m"
+  }
+ },
+ "unit-converter-mcp": {
+  "server": "Unit Converter MCP Server",
+  "version": "2.14.7",
+  "protocol": "2025-11-25",
+  "tools": 16,
+  "tools_with_output_schema": [
+   "convert_angle",
+   "convert_area",
+   "convert_batch",
+   "convert_computer_data",
+   "convert_density",
+   "convert_energy",
+   "convert_force",
+   "convert_length",
+   "convert_mass",
+   "convert_power",
+   "convert_pressure",
+   "convert_speed",
+   "convert_temperature",
+   "convert_time",
+   "convert_volume",
+   "list_supported_units"
+  ],
+  "tools_without_output_schema": [],
+  "ordinary_call": {
+   "tool": "convert_length",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "inch",
+    "to_unit": "millimeter"
+   },
+   "asks": "1 in in mm"
+  },
+  "failing_call": {
+   "tool": "convert_length",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "furlongzz",
+    "to_unit": "millimeter"
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [
+    "converted_value"
+   ],
+   "unit_fields": [
+    "converted_unit"
+   ],
+   "status_fields": {},
+   "json_in_text_only": null,
+   "text": "{\"original_value\":1.0,\"original_unit\":\"inch\",\"converted_value\":25.4,\"converted_unit\":\"millimeter\",\"conversion_type\":\"length\"}"
+  },
+  "failing": {
+   "isError": true,
+   "structuredContent": false,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {},
+   "json_in_text_only": false,
+   "text": "1 validation error for call[convert_length]\nfrom_unit\n  Input should be 'angstrom', 'astronomical unit', 'cable', 'centimeter', 'chain (surveyors)', 'decimeter', 'em (pica)', 'fathom', 'foot', 'foot (US survey)', 'furlong', 'hand', 'hectometer', 'inch', 'kilometer', 'light year', 'meter', 'micromete"
+  }
+ },
+ "mcp-units": {
+  "server": "mcp-units",
+  "version": "2.14.7",
+  "protocol": "2025-11-25",
+  "tools": 5,
+  "tools_with_output_schema": [
+   "check_compatibility",
+   "convert",
+   "list_compatible_units",
+   "parse_quantity",
+   "simplify"
+  ],
+  "tools_without_output_schema": [],
+  "ordinary_call": {
+   "tool": "convert",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "inch",
+    "to_unit": "millimeter"
+   },
+   "asks": "1 in in mm"
+  },
+  "failing_call": {
+   "tool": "convert",
+   "arguments": {
+    "value": 1.0,
+    "from_unit": "furlongzz",
+    "to_unit": "millimeter"
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [
+    "result.output_value"
+   ],
+   "unit_fields": [
+    "result.output_unit"
+   ],
+   "status_fields": {},
+   "json_in_text_only": null,
+   "text": "{\"input_value\":1.0,\"input_unit\":\"inch\",\"output_value\":25.4,\"output_unit\":\"millimeter\",\"conversion_factor\":25.4,\"dimensionality\":\"[length]\"}"
+  },
+  "failing": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {
+    "result.error": "'furlongzz' is not defined in the unit registry"
+   },
+   "json_in_text_only": null,
+   "text": "{\"input_unit\":\"furlongzz\",\"target_unit\":\"millimeter\",\"input_dimensionality\":\"unknown\",\"target_dimensionality\":\"unknown\",\"error\":\"'furlongzz' is not defined in the unit registry\"}"
+  }
+ },
+ "mcp-gnu-units": {
+  "server": "mcp-gnu-units",
+  "version": "1.30.0",
+  "protocol": "2025-11-25",
+  "tools": 6,
+  "tools_with_output_schema": [],
+  "tools_without_output_schema": [
+   "convert",
+   "convert_to_si",
+   "define_unit",
+   "find_units",
+   "info",
+   "list_prefixes"
+  ],
+  "ordinary_call": {
+   "tool": "convert",
+   "arguments": {
+    "from_expr": "1 inch",
+    "to_expr": "mm"
+   },
+   "asks": "1 in in mm"
+  },
+  "failing_call": {
+   "tool": "convert",
+   "arguments": {
+    "from_expr": "1 furlongzz",
+    "to_expr": "mm"
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": false,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {},
+   "json_in_text_only": true,
+   "text": "{\n  \"from\": \"1 inch\",\n  \"to\": \"mm\",\n  \"result\": \"25.4 mm\",\n  \"value\": 25.4,\n  \"exact\": true\n}"
+  },
+  "failing": {
+   "isError": true,
+   "structuredContent": false,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {},
+   "json_in_text_only": false,
+   "text": "Error executing tool convert: 'furlongzz' is not a defined unit"
+  }
+ },
+ "measurement-uncertainty-mcp": {
+  "server": "measurement-uncertainty",
+  "version": "1.30.0",
+  "protocol": "2025-11-25",
+  "tools": 11,
+  "tools_with_output_schema": [],
+  "tools_without_output_schema": [
+   "apply_uncertainty_template",
+   "combine_uncertainty",
+   "expanded_uncertainty",
+   "list_uncertainty_templates",
+   "monte_carlo_propagate",
+   "propagate_uncertainty",
+   "type_a_uncertainty",
+   "type_b_normal",
+   "type_b_rectangular",
+   "type_b_triangular",
+   "welch_satterthwaite"
+  ],
+  "ordinary_call": {
+   "tool": "type_a_uncertainty",
+   "arguments": {
+    "samples": [
+     10.1,
+     10.2,
+     10.3
+    ]
+   },
+   "asks": "Type A uncertainty of three readings"
+  },
+  "failing_call": {
+   "tool": "type_a_uncertainty",
+   "arguments": {
+    "samples": []
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": false,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {},
+   "json_in_text_only": true,
+   "text": "{\n  \"n\": 3,\n  \"mean\": 10.2,\n  \"std\": 0.10000000000000053,\n  \"standard_uncertainty\": 0.05773502691896289,\n  \"degrees_of_freedom\": 2\n}"
+  },
+  "failing": {
+   "isError": true,
+   "structuredContent": false,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {},
+   "json_in_text_only": false,
+   "text": "Input validation error: [] is too short"
+  }
+ },
+ "p6plab-mcp-calculator": {
+  "server": "Scientific Calculator",
+  "version": "2.14.7",
+  "protocol": "2025-11-25",
+  "tools": 70,
+  "tools_with_output_schema": [
+   "absolute",
+   "add",
+   "amortization_schedule",
+   "analyze_equation",
+   "ceil",
+   "complex_arithmetic",
+   "complex_conjugate",
+   "complex_functions",
+   "complex_magnitude",
+   "complex_phase",
+   "compound_interest",
+   "convert_angle",
+   "convert_currency",
+   "convert_multiple_units",
+   "convert_units",
+   "correlation",
+   "derivative",
+   "descriptive_stats",
+   "divide",
+   "exp",
+   "exponential",
+   "factorial",
+   "find_roots",
+   "find_unit_by_name",
+   "floor",
+   "future_value_annuity",
+   "gcd",
+   "get_available_units",
+   "get_constant",
+   "get_conversion_factor",
+   "get_currency_info",
+   "get_exchange_rate",
+   "get_supported_currencies",
+   "get_unit_info",
+   "hyperbolic",
+   "integral",
+   "internal_rate_of_return",
+   "lcm",
+   "limit",
+   "list_constants",
+   "loan_payment",
+   "log",
+   "logarithm",
+   "matrix_add",
+   "matrix_determinant",
+   "matrix_eigenvalues",
+   "matrix_inverse",
+   "matrix_multiply",
+   "mean",
+   "median",
+   "modulo",
+   "multiply",
+   "net_present_value",
+   "percentile",
+   "polar_conversion",
+   "power",
+   "present_value",
+   "round",
+   "search_constants",
+   "solve_linear",
+   "solve_linear_system",
+   "solve_polynomial",
+   "solve_quadratic",
+   "solve_system",
+   "sqrt",
+   "std_dev",
+   "subtract",
+   "taylor_series",
+   "trigonometric",
+   "validate_unit_compatibility"
+  ],
+  "tools_without_output_schema": [],
+  "ordinary_call": {
+   "tool": "convert_units",
+   "arguments": {
+    "params": {
+     "value": 1.0,
+     "from_unit": "inch",
+     "to_unit": "millimeter"
+    }
+   },
+   "asks": "1 in in mm (its conversion tool)"
+  },
+  "failing_call": {
+   "tool": "convert_units",
+   "arguments": {
+    "params": {
+     "value": 1.0,
+     "from_unit": "furlongzz",
+     "to_unit": "millimeter"
+    }
+   }
+  },
+  "ordinary": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {
+    "success": true,
+    "result.success": true,
+    "result.result.status": "placeholder"
+   },
+   "json_in_text_only": null,
+   "text": "{\"success\":true,\"result\":{\"success\":true,\"result\":{\"result\":\"Unit conversion not yet implemented\",\"status\":\"placeholder\"},\"service\":\"units\",\"operation\":\"convert_units\",\"tool_name\":\"get_unit_info\"},\"execution_time_ms\":0.06961822509765625,\"operation\":\"convert_units\"}"
+  },
+  "failing": {
+   "isError": false,
+   "structuredContent": true,
+   "number_fields": [],
+   "unit_fields": [],
+   "status_fields": {
+    "success": true,
+    "result.success": true,
+    "result.result.status": "placeholder"
+   },
+   "json_in_text_only": null,
+   "text": "{\"success\":true,\"result\":{\"success\":true,\"result\":{\"result\":\"Unit conversion not yet implemented\",\"status\":\"placeholder\"},\"service\":\"units\",\"operation\":\"convert_units\",\"tool_name\":\"get_unit_info\"},\"execution_time_ms\":0.06747245788574219,\"operation\":\"convert_units\"}"
+  }
+ },
+ "_client": {
+  "mcp": "1.30.0"
+ }
+}
