@@ -475,3 +475,22 @@ class DefinitionsSweepReference(unittest.TestCase):
         spec.loader.exec_module(module)
         self.assertEqual(module.check(), [])
         self.assertEqual(len(module.UNITS), len({u[0] for u in module.UNITS}))
+
+
+class DigitsLost(unittest.TestCase):
+    """tools/digits_lost.py: the TraCIM metric (IMEKO 2015, TC21 paper 415)."""
+
+    def test_exact_answer_loses_nothing(self):
+        from tools.digits_lost import digits_lost
+        p, d, a = digits_lost(25.4, "25.4", True)
+        self.assertLess(p, 0.5)
+
+    def test_printed_reference_sets_the_floor(self):
+        from tools.digits_lost import digits_lost
+        p, d, a = digits_lost(0.0108012344973, "0.0108012344973", False)
+        self.assertGreater(p, 3.5)
+
+    def test_wrong_answer_loses_many_digits(self):
+        from tools.digits_lost import digits_lost
+        p, d, a = digits_lost(25.3999992, "25.4", True)
+        self.assertGreater(p, 8)  # 3.1e-8 relative: about 8.1 digits
