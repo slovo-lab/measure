@@ -131,7 +131,7 @@
         "outputs": [
           {"name": "mean", "value": "10.2", "unit": "mm", "exact": true,
            "tolerance": {"kind": "relative", "value": "1e-12"}},
-          {"name": "standard_uncertainty", "value": "0.0707106781187", "unit": "mm", "exact": false,
+          {"name": "standard_uncertainty", "value": "0.070710678118654752440", "unit": "mm", "exact": false,
            "tolerance": {"kind": "relative", "value": "1e-9"}}
         ]
       },
@@ -141,7 +141,7 @@
          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
          "checked": "2026-11-24"}
       ],
-      "derivation": "Mean = 51.0/5 = 10.2. Deviations: -0.1, 0.1, 0, 0.2, -0.2; sum of squares = 0.10. u = sqrt(0.10/(5 x 4)) = sqrt(0.005) = 0.0707106781187 (rounded to 12 significant digits). The readings are made up for this pair; only the formulas come from the source."
+      "derivation": "Mean = 51.0/5 = 10.2. Deviations: -0.1, 0.1, 0, 0.2, -0.2; sum of squares = 0.10. u = sqrt(0.10/(5 x 4)) = sqrt(0.005) = 0.070710678118654752440 (rounded to 20 significant digits). The readings are made up for this pair; only the formulas come from the source."
     },
     {
       "id": "typeb-rectangular-half-width",
@@ -151,7 +151,7 @@
       "inputs": {"distribution": "rectangular", "half_width": "0.05", "unit": "mm"},
       "reference": {
         "outputs": [
-          {"name": "standard_uncertainty", "value": "0.0288675134595", "unit": "mm", "exact": false,
+          {"name": "standard_uncertainty", "value": "0.028867513459481288225", "unit": "mm", "exact": false,
            "tolerance": {"kind": "relative", "value": "1e-9"}}
         ]
       },
@@ -161,7 +161,7 @@
          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty",
          "checked": "2026-11-24"}
       ],
-      "derivation": "u = 0.05/sqrt(3) = 0.0288675134595 (rounded to 12 significant digits)."
+      "derivation": "u = 0.05/sqrt(3) = 0.028867513459481288225 (rounded to 20 significant digits)."
     },
     {
       "id": "comb-product-uncorrelated",
@@ -180,7 +180,7 @@
         "outputs": [
           {"name": "value", "value": "20", "unit": "W", "exact": true,
            "tolerance": {"kind": "relative", "value": "1e-12"}},
-          {"name": "combined_standard_uncertainty", "value": "0.447213595500", "unit": "W", "exact": false,
+          {"name": "combined_standard_uncertainty", "value": "0.44721359549995793928", "unit": "W", "exact": false,
            "tolerance": {"kind": "relative", "value": "1e-9"}}
         ]
       },
@@ -190,7 +190,7 @@
          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
          "checked": "2026-11-24"}
       ],
-      "derivation": "dP/dV = I = 2, dP/dI = V = 10. u_c^2 = (2 x 0.1)^2 + (10 x 0.04)^2 = 0.04 + 0.16 = 0.20. u_c = sqrt(0.20) = 0.447213595500 (rounded to 12 significant digits). The reference is the first-order result that the cited equation defines; a Monte Carlo result would differ slightly."
+      "derivation": "dP/dV = I = 2, dP/dI = V = 10. u_c^2 = (2 x 0.1)^2 + (10 x 0.04)^2 = 0.04 + 0.16 = 0.20. u_c = sqrt(0.20) = 0.44721359549995793928 (rounded to 20 significant digits). The reference is the first-order result that the cited equation defines; a Monte Carlo result would differ slightly."
     },
     {
       "id": "comb-sum-with-covariance",
@@ -766,7 +766,7 @@
           },
           {
             "name": "combined_standard_uncertainty",
-            "value": "0.0447213595500",
+            "value": "0.044721359549995793928",
             "unit": "ohm",
             "exact": false,
             "tolerance": {
@@ -784,7 +784,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "dR/dV = 1/I = 1/3, dR/dI = -V/I^2 = -12/9. u_c^2 = (0.06/3)^2 + (12 x 0.03/9)^2 = 0.0004 + 0.0016 = 0.002. u_c = sqrt(0.002) = 0.0447213595500 (rounded to 12 significant digits)."
+      "derivation": "dR/dV = 1/I = 1/3, dR/dI = -V/I^2 = -12/9. u_c^2 = (0.06/3)^2 + (12 x 0.03/9)^2 = 0.0004 + 0.0016 = 0.002. u_c = sqrt(0.002) = 0.044721359549995793928 (rounded to 20 significant digits)."
     },
     {
       "id": "comb-difference-with-covariance",
@@ -830,7 +830,7 @@
           },
           {
             "name": "combined_standard_uncertainty",
-            "value": "0.00424264068712",
+            "value": "0.0042426406871192851464",
             "unit": "mm",
             "exact": false,
             "tolerance": {
@@ -848,7 +848,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "Sensitivity coefficients are 1 and -1. u_c^2 = 0.005^2 + 0.005^2 - 2 x 0.000016 = 0.000025 + 0.000025 - 0.000032 = 0.000018 mm^2. u_c = sqrt(0.000018) = 0.00424264068712 mm (rounded to 12 significant digits). Ignoring the covariance would give 0.00707 mm."
+      "derivation": "Sensitivity coefficients are 1 and -1. u_c^2 = 0.005^2 + 0.005^2 - 2 x 0.000016 = 0.000025 + 0.000025 - 0.000032 = 0.000018 mm^2. u_c = sqrt(0.000018) = 0.0042426406871192851464 mm (rounded to 20 significant digits). Ignoring the covariance would give 0.00707 mm."
     },
     {
       "id": "comb-square-same-variable",
@@ -935,7 +935,7 @@
           },
           {
             "name": "combined_standard_uncertainty",
-            "value": "0.0128062484749",
+            "value": "0.012806248474865697373",
             "unit": "W",
             "exact": false,
             "tolerance": {
@@ -953,7 +953,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "In volts, V = 5 V with u = 0.02 V. dP/dV = I = 0.4, dP/dI = V = 5. u_c^2 = (0.4 x 0.02)^2 + (5 x 0.002)^2 = 0.000064 + 0.0001 = 0.000164. u_c = sqrt(0.000164) = 0.0128062484749 W (rounded to 12 significant digits)."
+      "derivation": "In volts, V = 5 V with u = 0.02 V. dP/dV = I = 0.4, dP/dI = V = 5. u_c^2 = (0.4 x 0.02)^2 + (5 x 0.002)^2 = 0.000064 + 0.0001 = 0.000164. u_c = sqrt(0.000164) = 0.012806248474865697373 W (rounded to 20 significant digits)."
     },
     {
       "id": "comb-linear-combination",
@@ -990,7 +990,7 @@
           },
           {
             "name": "combined_standard_uncertainty",
-            "value": "0.632455532034",
+            "value": "0.63245553203367586640",
             "unit": "m",
             "exact": false,
             "tolerance": {
@@ -1008,7 +1008,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "Sensitivity coefficients are 2 and 3. u_c^2 = (2 x 0.1)^2 + (3 x 0.2)^2 = 0.04 + 0.36 = 0.4. u_c = sqrt(0.4) = 0.632455532034 m (rounded to 12 significant digits)."
+      "derivation": "Sensitivity coefficients are 2 and 3. u_c^2 = (2 x 0.1)^2 + (3 x 0.2)^2 = 0.04 + 0.36 = 0.4. u_c = sqrt(0.4) = 0.63245553203367586640 m (rounded to 20 significant digits)."
     },
     {
       "id": "typea-mean-four-readings",
@@ -1038,7 +1038,7 @@
           },
           {
             "name": "standard_uncertainty",
-            "value": "0.0108012344973",
+            "value": "0.010801234497346433718",
             "unit": "V",
             "exact": false,
             "tolerance": {
@@ -1056,7 +1056,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "Mean = 20.04/4 = 5.01. Deviations: 0, 0.02, -0.03, 0.01; sum of squares = 0.0014. u = sqrt(0.0014/(4 x 3)) = 0.0108012344973 (rounded to 12 significant digits). The readings are made up for this pair."
+      "derivation": "Mean = 20.04/4 = 5.01. Deviations: 0, 0.02, -0.03, 0.01; sum of squares = 0.0014. u = sqrt(0.0014/(4 x 3)) = 0.010801234497346433718 (rounded to 20 significant digits). The readings are made up for this pair."
     },
     {
       "id": "typeb-triangular-half-width",
@@ -1072,7 +1072,7 @@
         "outputs": [
           {
             "name": "standard_uncertainty",
-            "value": "0.0244948974278",
+            "value": "0.024494897427831780982",
             "unit": "mm",
             "exact": false,
             "tolerance": {
@@ -1090,7 +1090,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "u = 0.06/sqrt(6) = 0.0244948974278 (rounded to 12 significant digits)."
+      "derivation": "u = 0.06/sqrt(6) = 0.024494897427831780982 (rounded to 20 significant digits)."
     },
     {
       "id": "comb-square-as-power",
@@ -1332,7 +1332,7 @@
         "outputs": [
           {
             "name": "effective_degrees_of_freedom",
-            "value": "12.8351397604",
+            "value": "12.835139760410724472",
             "unit": "1",
             "exact": false,
             "tolerance": {
@@ -1350,7 +1350,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "u_c^2 = 0.09 + 0.16 = 0.25, so u_c^4 = 0.0625. Denominator: 0.3^4/4 + 0.4^4/9 = 0.002025 + 0.0028444... = 0.0048694... Result: 12.8351397604 (rounded to 12 significant digits). Truncated as the source suggests, this is 12."
+      "derivation": "u_c^2 = 0.09 + 0.16 = 0.25, so u_c^4 = 0.0625. Denominator: 0.3^4/4 + 0.4^4/9 = 0.002025 + 0.0028444... = 0.0048694... Result: 12.835139760410724472 (rounded to 20 significant digits). Truncated as the source suggests, this is 12."
     },
     {
       "id": "dof-welch-satterthwaite-three",
@@ -1378,7 +1378,7 @@
         "outputs": [
           {
             "name": "effective_degrees_of_freedom",
-            "value": "31.1538461538",
+            "value": "31.153846153846153846",
             "unit": "1",
             "exact": false,
             "tolerance": {
@@ -1396,7 +1396,7 @@
           "checked": "2026-11-24"
         }
       ],
-      "derivation": "u_c^2 = 1 + 4 + 4 = 9, so u_c^4 = 81. Denominator: 1/5 + 16/10 + 16/20 = 2.6. Result: 81/2.6 = 31.1538461538 (rounded to 12 significant digits). Truncated, this is 31."
+      "derivation": "u_c^2 = 1 + 4 + 4 = 9, so u_c^4 = 81. Denominator: 1/5 + 16/10 + 16/20 = 2.6. Result: 81/2.6 = 31.153846153846153846 (rounded to 20 significant digits). Truncated, this is 31."
     },
     {
       "id": "round-half-odd-goes-up",

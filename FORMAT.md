@@ -55,7 +55,7 @@ More tasks will be added when the first pair that needs them is written, and the
 ] }
 ```
 
-- `exact: true` means the stated value is the whole answer. `exact: false` means it is rounded to 12 significant digits.
+- `exact: true` means the stated value is the whole answer. `exact: false` means it is rounded to 20 significant digits (12 until 3 December 2026; changed so that the reference itself is accurate well beyond double precision, following Forbes, Smith and Kok, IMEKO 2015, TC21 paper 415; see `docs/2026-12-03-tracim-metric.md`). Tolerances did not change.
 - `tolerance` says how far a tool's answer may be from the reference and still pass: `relative` (a fraction of the reference value) or `absolute` (in the output unit). Almost all tolerances only allow for ordinary double-precision arithmetic: `1e-12` for exact answers and `1e-9` for rounded ones. Two Type B pairs use `1e-4`, because the divisor printed in their source (3, or 1.960) is itself rounded and a tool that uses the exact normal quantile must not fail for that; each such pair says so in its derivation. Tolerances are not a judgment about how much error is acceptable in practice.
 - A pair where the correct behaviour is to refuse (for example, adding a length to a time) has `"reference": { "outcome": "refuse" }` and no outputs. A tool passes if it reports an error or declines, and fails if it returns any number. The first such pair, `dim-add-length-time`, was added on 24 November 2026. The pair `dim-add-foot-inch` is the opposite control: a sum of two lengths in different units, which has an answer, so that a tool cannot pass this category by refusing every sum.
 

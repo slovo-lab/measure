@@ -1,0 +1,69 @@
+{
+ "method": "Forbes, Smith, Kok, IMEKO 2015, TC21 paper 415, section 3.3",
+ "trials": 10000,
+ "m": 1,
+ "seed": 20261203,
+ "sensitivity": {
+  "conv-degc-k": {
+   "value": 1.0
+  },
+  "conv-degf-degc": {
+   "value": 1.479
+  },
+  "typea-mean-five-readings": {
+   "mean": 1.0,
+   "standard_uncertainty": 32.629
+  },
+  "typeb-rectangular-half-width": {
+   "standard_uncertainty": 1.0
+  },
+  "comb-product-uncorrelated": {
+   "value": 1.425,
+   "combined_standard_uncertainty": 1.161
+  },
+  "comb-sum-with-covariance": {
+   "value": 1.0,
+   "combined_standard_uncertainty": 1.0
+  },
+  "conv-degf-k": {
+   "value": 1.0
+  },
+  "comb-quotient-uncorrelated": {
+   "value": 1.422,
+   "combined_standard_uncertainty": 2.149
+  },
+  "comb-difference-with-covariance": {
+   "value": 1.787,
+   "combined_standard_uncertainty": 2.147
+  },
+  "comb-square-same-variable": {
+   "value": 2.021,
+   "combined_standard_uncertainty": 1.417
+  },
+  "comb-product-mixed-units": {
+   "value": 1.416,
+   "combined_standard_uncertainty": 1.026
+  },
+  "comb-linear-combination": {
+   "value": 1.0,
+   "combined_standard_uncertainty": 1.0
+  },
+  "typea-mean-four-readings": {
+   "mean": 1.0,
+   "standard_uncertainty": 133.965
+  },
+  "typeb-triangular-half-width": {
+   "standard_uncertainty": 1.0
+  },
+  "comb-square-as-power": {
+   "value": 2.004,
+   "combined_standard_uncertainty": 1.42
+  },
+  "dof-welch-satterthwaite-two": {
+   "effective_degrees_of_freedom": 1.0
+  },
+  "dof-welch-satterthwaite-three": {
+   "effective_degrees_of_freedom": 1.0
+  }
+ }
+}

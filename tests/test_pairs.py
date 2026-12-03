@@ -235,8 +235,9 @@ class PublishedFile(unittest.TestCase):
                         # Exact answers must match to all 40 working digits.
                         self.assertLessEqual(abs(ours - stated), abs(ours) * Decimal("1e-38"))
                     else:
-                        # Rounded answers are written to 12 significant digits.
-                        self.assertLessEqual(abs(ours - stated), abs(ours) * Decimal("5e-12"))
+                        # Rounded answers are written to 20 significant digits
+                        # (12 until 3 December 2026).
+                        self.assertLessEqual(abs(ours - stated), abs(ours) * Decimal("5e-20"))
 
     def test_rounding_error_is_inside_tolerance(self):
         """A rounded reference must be much more precise than its tolerance."""
@@ -489,8 +490,42 @@ class DigitsLost(unittest.TestCase):
         from tools.digits_lost import digits_lost
         p, d, a = digits_lost(0.0108012344973, "0.0108012344973", False)
         self.assertGreater(p, 3.5)
+        p, d, a = digits_lost(0.010801234497346434, "0.010801234497346433718", False)
+        self.assertLess(p, 0.5)
 
     def test_wrong_answer_loses_many_digits(self):
         from tools.digits_lost import digits_lost
         p, d, a = digits_lost(25.3999992, "25.4", True)
         self.assertGreater(p, 8)  # 3.1e-8 relative: about 8.1 digits
+
+    def test_sensitivity_divides_the_loss(self):
+        from tools.digits_lost import digits_lost
+        p1, _, _ = digits_lost(1.0 + 1e-13, "1", True, 1.0)
+        p2, _, _ = digits_lost(1.0 + 1e-13, "1", True, 100.0)
+        self.assertAlmostEqual(p1 - p2, 2, delta=0.1)
+
+
+class Sensitivity(unittest.TestCase):
+    """tools/sensitivity.py: Monte Carlo sensitivity (IMEKO 2015, TC21 paper 415, 3.3)."""
+
+    def setUp(self):
+        sys.path.insert(0, ROOT)
+        import random
+        from tools.sensitivity import sensitivity
+        self.s = lambda pid: sensitivity(by_id(load(), pid), 2000, 1, random.Random(1))
+
+    def test_sum_is_not_sensitive(self):
+        self.assertEqual(self.s("comb-sum-with-covariance")["value"], 1.0)
+
+    def test_product_is_about_root_two(self):
+        self.assertAlmostEqual(self.s("comb-product-uncorrelated")["value"], 2 ** 0.5, delta=0.1)
+
+    def test_spread_of_close_readings_is_sensitive(self):
+        # Four readings near 5.01 with a spread of 0.02: about two digits.
+        self.assertGreater(self.s("typea-mean-four-readings")["standard_uncertainty"], 50)
+
+    def test_published_file_matches(self):
+        with open(os.path.join(ROOT, "pairs", "sensitivity.json"), encoding="utf-8") as handle:
+            published = json.load(handle)["sensitivity"]
+        self.assertEqual(set(published), set(published) & {p["id"] for p in load()["pairs"]})
+
