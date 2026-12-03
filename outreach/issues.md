@@ -67,3 +67,5 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 - **PTB:** Dr Alex Knaak forwarded the letter to the TraCIM team (08:28 UTC); they are at a conference this week and will answer directly at the beginning of next week.
 - **CEM:** acknowledgement of receipt from its citizens' office (reference 26CONS0591, 10:43 UTC); an answer is to follow.
 - Mathmet (Pennecchi): no answer yet.
+
+3 December 2026, 20:10: **letter to NIST sent** (Dr William F. Guthrie, contact of SRD 140 in the data.gov record; william.guthrie@nist.gov; Gmail thread 1a23d4fe0f57d111) after the owner's yes: may Measure quote StRD certified values in its question file, with the citation? Until an answer, pairs point to NIST's files and read the values at run time (`sweeps/strd/fetch.py`).
