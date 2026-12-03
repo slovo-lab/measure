@@ -247,6 +247,22 @@ def one_tool(tool, args, commits, client_dir, pairs_file, workaround=False):
     return record, report
 
 
+def code_commit():
+    """The commit of the bench's own code (bench/, tools/) the round ran with,
+    with "+changes" if the working tree differs from it (Mathmet QA plan, Q10.4)."""
+    code, out, _ = _run(["git", "-C", ROOT, "rev-parse", "HEAD"])
+    if code:
+        return "unknown"
+    dirty, _, _ = _run(["git", "-C", ROOT, "diff", "--quiet", "HEAD", "--", "bench", "tools"])
+    return out.strip() + ("+changes" if dirty else "")
+
+
+def measure_version():
+    sys.path.insert(0, ROOT)
+    from bench import __version__
+    return __version__
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Run one round of Measure.")
     parser.add_argument("--out", required=True, help="directory for environments and output")
@@ -293,6 +309,7 @@ def main(argv=None):
 
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     header = {"run_at": stamp, "python": platform.python_version(),
+              "code_commit": code_commit(), "measure_version": measure_version(),
               "pairs_commit": args.pairs_commit, "pairs": len(json.loads(pairs_text)["pairs"]),
               "client": CLIENT_MCP, "commits": commits}
     with open(os.path.join(args.out, "install.json"), "w") as handle:

@@ -365,7 +365,8 @@ def run(pairs, adapter):
     incomplete = sum(1 for r in results if r["verdict"] == "incomplete")
     if incomplete:      # only version 2 questions can earn it
         summary["incomplete"] = incomplete
-    return {"tool": adapter.name, "versions": adapter.versions(),
+    from bench import __version__
+    return {"tool": adapter.name, "versions": adapter.versions(), "measure_version": __version__,
             "summary": summary, "results": results}
 
 
