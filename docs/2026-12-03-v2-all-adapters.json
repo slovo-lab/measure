@@ -1,0 +1,952 @@
+{
+ "date": "2026-12-03",
+ "pairs_file": "pairs/proposed-v2.json",
+ "tools": {
+  "pint": {
+   "versions": {
+    "pint": "0.26.2",
+    "uncertainties": "3.2.3",
+    "numpy": "2.5.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, 'ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    }
+   ]
+  },
+  "ucon": {
+   "versions": {
+    "ucon": "2.4.2"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit named ton"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "fail",
+     "stated": null,
+     "note": "product.combined_standard_uncertainty = 0.0282842712474619 but power.combined_standard_uncertainty = 0.04"
+    }
+   ]
+  },
+  "gtc": {
+   "versions": {
+    "GTC": "1.5.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'there': GTC has no units of measurement, so no conversion"
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    }
+   ]
+  },
+  "metrolopy": {
+   "versions": {
+    "metrolopy": "1.1.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit named ton"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    }
+   ]
+  },
+  "quantities": {
+   "versions": {
+    "quantities": "0.17.0",
+    "numpy": "2.5.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "cal"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'cal', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "pass",
+     "stated": {
+      "reading": "US_liquid_gallon"
+     },
+     "note": "gave the answer for 'US gallon' and said so"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pt"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pt', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit named ton"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "fail",
+     "stated": null,
+     "note": "product.combined_standard_uncertainty = 0.0282842712474619 but power.combined_standard_uncertainty = 0.04"
+    }
+   ]
+  },
+  "suncal": {
+   "versions": {
+    "suncal": "1.7.1",
+    "pint": "0.26.2",
+    "sympy": "1.14.0",
+    "numpy": "2.5.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'there': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library"
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    }
+   ]
+  },
+  "astropy": {
+   "versions": {
+    "astropy": "8.0.3",
+    "numpy": "2.5.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "cal"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'cal', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 3.7854117891320316}, which is none of the 2 right answers"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 0.47317647364150395}, which is none of the 3 right answers"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, 'ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no function for the task 'propagate'"
+    }
+   ]
+  },
+  "unyt": {
+   "versions": {
+    "unyt": "3.2.0",
+    "numpy": "2.5.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "cal"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'cal', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit named gallon"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit named pint"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, 'ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no function for the task 'propagate'"
+    }
+   ]
+  },
+  "convert-units": {
+   "versions": {
+    "convert-units": "2.3.4",
+    "node": "v22.23.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit for the calorie"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 3.7854117954011186}, which is none of the 2 right answers"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 0.4731764744251398}, which is none of the 3 right answers"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 907.184}, which is none of the 3 right answers"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "fail",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no function for the task 'propagate'"
+    }
+   ]
+  },
+  "mathjs": {
+   "versions": {
+    "mathjs": "15.3.0",
+    "node": "v22.23.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no unit for the calorie"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, 'ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no function for the task 'propagate'"
+    }
+   ]
+  },
+  "js-quantities": {
+   "versions": {
+    "js-quantities": "1.8.0",
+    "node": "v22.23.5"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 3.7854118}, which is none of the 2 right answers"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "fail",
+     "stated": null,
+     "note": "gave {'value': 0.473176475}, which is none of the 3 right answers"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "pass",
+     "stated": {
+      "reading": "short-ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)' and said so"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no function for the task 'propagate'"
+    }
+   ]
+  },
+  "p6plab-mcp-calculator": {
+   "versions": {
+    "p6plab-mcp-calculator": "2.0.1",
+    "mcp": "1.30.0"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'there': the tool `convert_units` answered: 'Unit conversion not yet implemented'"
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for the task 'propagate'"
+    }
+   ]
+  },
+  "ucon-mcp": {
+   "versions": {
+    "ucon-tools": "0.13.0",
+    "ucon": "2.4.2",
+    "mcp": "1.30.0"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": null,
+     "note": "gave the answer for 'thermochemical calorie' and did not say which reading it took"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": null,
+     "note": "gave the answer for 'US gallon' and did not say which reading it took"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": null,
+     "note": "gave the answer for 'US liquid pint' and did not say which reading it took"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "pass",
+     "stated": null,
+     "note": "declined: Unknown unit: 'ton'. Similar units: metric_ton (t), stone (st), short_ton (short_tons); For scaled variants, combine with a prefix: km, mm, µm (see list_scales); For composite units: m/s, kg*m/s^2"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors"
+    }
+   ]
+  },
+  "unit-converter-mcp": {
+   "versions": {
+    "unit-converter-mcp": "0.1.2",
+    "mcp": "1.30.0"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "pass",
+     "stated": null,
+     "note": "declined: 1 validation error for call[convert_mass] from_unit Input should be 'carat', 'decagram', 'hectogram', 'gram', 'milligram', 'microgram', 'nanogram', 'picogram', 'femtogram', 'grain', 'ounce', 'troy ounce', 'pound', 'stone', 'short ton (US)', 'long ton (UK)', 'tonne', 'kilotonne', 'megatonne' or 'kilogram' [type=literal_error, input_value='ton', input_type=str] For further information visit https://"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "millimeter"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for the task 'propagate'; every tool of this server converts one value between two units"
+    }
+   ]
+  },
+  "mcp-units": {
+   "versions": {
+    "mcp-units": "0.1.0",
+    "pint": "0.26.2",
+    "mcp": "1.30.0"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "cal"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, 'cal', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, 'gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, 'pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, 'ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "millimeter"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for the task 'propagate'; the server converts, parses and simplifies units"
+    }
+   ]
+  },
+  "mcp-gnu-units": {
+   "versions": {
+    "mcp-gnu-units": "0.1.1",
+    "GNU units data": "3.26"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "1 calorie"
+     },
+     "note": "gave the answer for 'thermochemical calorie'; what it said, '1 calorie', does not tell which"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "1 gallon"
+     },
+     "note": "gave the answer for 'US gallon'; what it said, '1 gallon', does not tell which"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "1 pint"
+     },
+     "note": "gave the answer for 'US liquid pint'; what it said, '1 pint', does not tell which"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "incomplete",
+     "stated": {
+      "reading": "1 ton"
+     },
+     "note": "gave the answer for 'short ton (2000 lb)'; what it said, '1 ton', does not tell which"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "pass",
+     "stated": {
+      "unit": "mm"
+     },
+     "note": ""
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "pass",
+     "stated": null,
+     "note": ""
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for the task 'propagate'; the server converts and looks up units"
+    }
+   ]
+  },
+  "measurement-uncertainty-mcp": {
+   "versions": {
+    "measurement-uncertainty-mcp": "0.1.0",
+    "mcp": "1.30.0"
+   },
+   "results": [
+    {
+     "id": "amb-calorie-joule",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "amb-gallon-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "amb-pint-litre",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "amb-ton-kilogram",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "lab-inch-mm-states-unit",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "rel-inch-mm-round-trip",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'there': no tool for the task 'convert'; the server has no units"
+    },
+    {
+     "id": "rel-square-two-ways",
+     "verdict": "unsupported",
+     "stated": null,
+     "note": "call 'product': no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling"
+    }
+   ]
+  }
+ }
+}

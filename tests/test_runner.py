@@ -772,6 +772,20 @@ class NodeAdapterTests(unittest.TestCase):
         self.assertEqual(answer.outputs["value"], own["value"])
         self.assertEqual(answer.stated["unit"], own["unit"])
 
+    def test_mathjs_and_js_quantities_say_how_they_read_the_unit(self):
+        # Added 3 December 2026: both now pass on the name the library itself
+        # holds for the unit it converted from, as the other adapters do.
+        from bench.node_client import ask
+        for adapter, unit, expected in ((self.adapters[0], "gal", "gal"),
+                                        (self.adapters[1], "ton", "short-ton"),
+                                        (self.adapters[1], "mm", "millimeter"),
+                                        (self.adapters[1], "m/s", "meter / second")):
+            own = ask({"library": adapter.library, "op": "convert", "value": 1.0,
+                       "unit": unit, "to_unit": unit})
+            self.assertEqual(own["reading"], expected, adapter.name)
+        answer = self.adapters[1].solve(BY_ID["conv-pound-kg"])
+        self.assertEqual(answer.stated["reading"], "pound")
+
     def test_js_quantities_is_asked_about_a_temperature_not_a_difference(self):
         adapter = self.adapters[1]
         self.assertEqual(adapter._names(None, ["degC", "K"]), ["tempC", "tempK"])
