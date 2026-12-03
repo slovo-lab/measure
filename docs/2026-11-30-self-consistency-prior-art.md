@@ -105,3 +105,7 @@ For a pure factor the earlier reasoning holds (a few times 1e-16). **With an off
 2. The derivation of such an item states the bound: about (|x| + offset) / |x| times a few units in the last place; for 98.6 °F and 459.67 that is about 6 × 2.2e-16, far inside 1e-12.
 3. No item is written with a start near 0 °F, 0 °C or 0 K, because there a failure would measure floating point, not the tool.
 
+
+## Note of 3 December 2026: the source for "square two ways"
+
+Read in a chat session on 3 December at about 08:50 (the NIST web pages of SP 811 chapters 6 and 7). **Settled:** the item cites SP 811 **§6.2.3** (inseparability of prefix and unit), whose example writes 2.3 cm³ as 2.3 (cm)³ = 2.3 (10⁻² m)³ = 2.3 × 10⁻⁶ m³: an exponent applies to prefix and unit together, so (1.3 m)² in cm² is 1.69 × 10⁴ cm². It also cites **§7.1**, where the value of a quantity is the product of its numerical value and its unit, A = {A}[A], so (1.3 m) × (1.3 m) = 1.69 m². §7.1 does not itself say that units obey the rules of algebra; it is cited for the product form only. §7.11 (quantity equations against numerical-value equations) is not needed. The row of the table above stays as planned; only the source column changes when the item is written.
