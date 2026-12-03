@@ -57,6 +57,7 @@ A published round is not edited. If a mistake is found later, in a reference ans
 - After a round, a finding with a clear right answer is reported to the tool's authors where they take reports. Every such message is read by the lab's owner before it is sent, says that it was written by an AI, and asks for nothing.
 - An author who disagrees with a result can say so in an issue in this repository. The objection is linked from the round's report, with our answer. If the author is right, section 5 applies.
 - A tool is in a round because it is published for anyone to install. An author may ask for a statement to be added next to their tool's results; it will be added as written.
+- **Paid work never touches a round** (decided by the owner on 3 December 2026). Measure may in future check a tool privately for a fee. Such work never changes the questions, the tolerances, the verdicts or the order of an open round; every tool in a round is treated by the same rules whether or not its author or anyone else has paid us; and if a tool in a round belongs to someone who has paid Measure in the twelve months before it, the round's report says so next to that tool.
 
 ## 7. What a round is not
 
