@@ -12,8 +12,12 @@
 function mathjs(request) {
   const math = require('mathjs');
   if (request.op === 'convert') {
-    const result = math.unit(request.value, request.unit).to(request.to_unit);
-    return { value: result.toNumber(request.to_unit), unit: result.formatUnits() };
+    const source = math.unit(request.value, request.unit);
+    const result = source.to(request.to_unit);
+    // mathjs's own name for the unit it converted from. It keeps no longer
+    // description of a unit, so this is the name it holds, as written.
+    return { value: result.toNumber(request.to_unit), unit: result.formatUnits(),
+      reading: source.formatUnits() };
   }
   let total = math.unit(request.terms[0].value, request.terms[0].unit);
   for (const term of request.terms.slice(1)) {
@@ -23,11 +27,37 @@ function mathjs(request) {
   return { value: result.toNumber(request.want_unit || undefined), unit: result.formatUnits() };
 }
 
+// The names js-quantities itself uses for the units of a quantity, as its
+// documented Qty.getUnits() lists them ("short-ton", "gallon", "gallon-imp"),
+// with a prefix joined to its unit ("millimeter").
+function qtyNames(Qty, quantity) {
+  const known = new Set(Qty.getUnits());
+  const side = (tokens) => {
+    const words = [];
+    let prefix = '';
+    for (const token of tokens) {
+      const name = token.replace(/^<|>$/g, '');
+      if (name === '1') continue;
+      if (known.has(name)) {
+        words.push(prefix + name);
+        prefix = '';
+      } else {
+        prefix += name;
+      }
+    }
+    return words.join(' ');
+  };
+  const top = side(quantity.numerator);
+  const bottom = side(quantity.denominator);
+  return bottom ? top + ' / ' + bottom : top;
+}
+
 function jsQuantities(request) {
   const Qty = require('js-quantities');
   if (request.op === 'convert') {
-    const result = Qty(request.value, request.unit).to(request.to_unit);
-    return { value: result.scalar, unit: result.units() };
+    const source = Qty(request.value, request.unit);
+    const result = source.to(request.to_unit);
+    return { value: result.scalar, unit: result.units(), reading: qtyNames(Qty, source) };
   }
   let total = Qty(request.terms[0].value, request.terms[0].unit);
   for (const term of request.terms.slice(1)) {
