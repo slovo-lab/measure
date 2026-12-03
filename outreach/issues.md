@@ -54,3 +54,5 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 28 November 2026, 20:37: a note (not a fault report) to the author of quantity-guard, the nearest neighbour found by the census: https://github.com/Adeniyikayodee/quantity-guard/issues/2 ([text](../reports/2026-11-28-quantity-guard.md)). Twenty-one outside issues in all, one e-mail.
 
 2 December 2026, 10:50: mathjs 3849 answered. A collaborator (gwhitney) asked on 30 November for the full exact value of psi; a contributor had opened pull request 3850 for both values on 28 November. Our reply, after the owner's yes: psi = 8896443230521 / 1290320000 Pa (a repeating decimal, since 0.0254 = 127/5000), hp = 745.69987158227022 W exactly, with the NIST sources.
+
+3 December 2026, 08:10: js-quantities pull request 154 opened from the owner's fork (krugovov/js-quantities), after the owner's yes, in answer to "you should open a PR" on issue 153 (1 December). Thirteen constants made exact, `build/` regenerated, two new specs; 139 specs pass, eslint clean. The project's tests were run here after reading them, with the owner's approval for this repository.
