@@ -78,3 +78,16 @@ class Lines(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CodeCommit(unittest.TestCase):
+    """Mathmet QA plan, Q10.4: a round records the commit of the bench's code."""
+
+    def test_names_a_commit(self):
+        commit = round_script.code_commit()
+        self.assertRegex(commit, r"^([0-9a-f]{40}(\+changes)?|unknown)$")
+
+    def test_measure_version(self):
+        from bench import __version__
+        self.assertEqual(round_script.measure_version(), __version__)
+

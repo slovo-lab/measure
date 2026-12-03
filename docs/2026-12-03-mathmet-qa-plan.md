@@ -61,6 +61,10 @@ M = mandatory at SWIL 2, R = recommended.
 - **Q12 Configuration:** tool versions pinned per round in `tools/round.py`, JavaScript pins in `bench/adapters/node/package.json`, Python requirements in `requirements-adapters.txt`.
 - **Q13 Areas:** mathematics: arithmetic and exact computation, measurement uncertainty evaluation (GUM law of propagation, Welch–Satterthwaite); metrology: interdisciplinary metrology (units and quantities, software).
 
+## 4a. Progress (3 December 2026, evening)
+
+The owner accepted SWIL 2 on 3 December. Closed the same day: user and functional requirements with a traceability table ([`REQUIREMENTS.md`](../REQUIREMENTS.md), DRAFT until the owner approves it), design and coding rules ([`DESIGN.md`](../DESIGN.md)), `bench.__version__` in every report, the code commit in round results (`tools/round.py`), a test for `tools/code_usability.py`. Left: approval of `REQUIREMENTS.md`, a tag per round.
+
 ## 5. What this means
 
 At SWIL 2 Measure meets most of the mandatory items already. The gaps are documentation, not testing: written user requirements, a traceability table, a design note, a version printed in every report, and the code commit in each round's results. All five fit before the January announcement. The plan will be filled in the Mathmet PDF itself once the owner accepts the SWIL, and published with the round of 4 January together with what using it taught us — which is the feedback the Mathmet letter offered.

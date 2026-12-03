@@ -562,3 +562,44 @@ class Relations(unittest.TestCase):
         self.assertEqual(ids, set(exact))
         for pid, (left, right) in exact.items():
             self.assertEqual(left, right, pid)
+
+
+class CodeUsability(unittest.TestCase):
+    """tools/code_usability.py: describe() reads a tool result without a server."""
+
+    def result(self, structured=None, text="", is_error=False):
+        class Text:
+            type = "text"
+        part = Text()
+        part.text = text
+
+        class Result:
+            pass
+        r = Result()
+        r.content, r.structuredContent, r.isError = [part], structured, is_error
+        return r
+
+    def describe(self, *args, **kw):
+        sys.path.insert(0, ROOT)
+        try:
+            from tools.code_usability import describe
+        except ImportError as exc:  # the module imports two adapters' unit tables
+            self.skipTest("code_usability needs the adapters' libraries: %s" % exc)
+        return describe(self.result(*args, **kw))
+
+    def test_fields_found(self):
+        d = self.describe({"converted_value": 25.4, "converted_unit": "mm"})
+        self.assertEqual(d["number_fields"], ["converted_value"])
+        self.assertEqual(d["unit_fields"], ["converted_unit"])
+        self.assertFalse(d["isError"])
+
+    def test_placeholder_has_no_number(self):
+        d = self.describe({"success": True, "status": "placeholder"})
+        self.assertEqual(d["number_fields"], [])
+        self.assertEqual(d["status_fields"], {"success": True, "status": "placeholder"})
+
+    def test_json_in_text_only(self):
+        d = self.describe(None, text='{"value": 25.4, "to": "mm"}')
+        self.assertTrue(d["json_in_text_only"])
+        self.assertFalse(d["structuredContent"])
+

@@ -160,6 +160,14 @@ class Run(unittest.TestCase):
         self.assertEqual(report["versions"], {"fake": "0"})
         self.assertEqual(sum(report["summary"].values()), len(PAIRS))
 
+    def test_report_carries_the_measure_version(self):
+        # Mathmet QA plan, Q7.1: every output names the version of the software.
+        import re
+        from bench import __version__
+        report = runner.run(PAIRS, Fake(echo))
+        self.assertEqual(report["measure_version"], __version__)
+        self.assertRegex(__version__, r"^\d+\.\d+\.\d+")
+
     def test_markdown_has_one_row_per_pair(self):
         text = runner.to_markdown(runner.run(PAIRS, Fake(echo)))
         for pair in PAIRS:
