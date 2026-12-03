@@ -1,0 +1,1682 @@
+[
+ {
+  "tool": "pint",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.24,
+  "relative_deviation": 1.6217188900111887e-16,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.9,
+  "relative_deviation": 1.5363086178596762e-15,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-product-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-product-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.395238800149362e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-sum-with-covariance",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-sum-with-covariance",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.0816681711721685e-17,
+  "reference_accuracy": 2.0816681711721685e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.2,
+  "relative_deviation": 1.31711497934533e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.3,
+  "relative_deviation": 2.220446049250313e-16,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.438062142861163e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "dim-add-foot-inch",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.2,
+  "relative_deviation": 1.31711497934533e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.420064141681832e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-difference-with-covariance",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-difference-with-covariance",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.72,
+  "relative_deviation": 1.6835555854609118e-13,
+  "reference_accuracy": 1.1785113019773806e-12
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-square-same-variable",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-square-same-variable",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.0816681711721685e-17,
+  "reference_accuracy": 2.0816681711721685e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-product-mixed-units",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-product-mixed-units",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.25,
+  "relative_deviation": 2.6785292171580893e-12,
+  "reference_accuracy": 3.9043440472046936e-12
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-linear-combination",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-linear-combination",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.55,
+  "relative_deviation": 5.122994555891741e-13,
+  "reference_accuracy": 7.905694150416896e-13
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-square-as-power",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "comb-square-as-power",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.07,
+  "relative_deviation": 3.700743415417188e-17,
+  "reference_accuracy": 3.700743415417188e-17
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-degf-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "pint",
+  "pair": "conv-degc-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.6691922871819005e-17,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-product-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-product-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.407651470915598e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.1111943483562372e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.164153218269348e-16,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.16,
+  "relative_deviation": 9.752248571444652e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "dim-add-foot-inch",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.1111943483562372e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.404548303224038e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-square-same-variable",
+  "output": "value",
+  "verdict": "fail",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-square-same-variable",
+  "output": "combined_standard_uncertainty",
+  "verdict": "fail",
+  "exact_reference": true,
+  "digits_lost": 15.12,
+  "relative_deviation": 0.2928932188134525,
+  "reference_accuracy": 2.0816681711721685e-17
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-product-mixed-units",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-product-mixed-units",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.25,
+  "relative_deviation": 2.67839375801255e-12,
+  "reference_accuracy": 3.9043440472046936e-12
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-linear-combination",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-linear-combination",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.55,
+  "relative_deviation": 5.122994555891741e-13,
+  "reference_accuracy": 7.905694150416896e-13
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-square-as-power",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon",
+  "pair": "comb-square-as-power",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.07,
+  "relative_deviation": 3.700743415417188e-17,
+  "reference_accuracy": 3.700743415417188e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "typea-mean-five-readings",
+  "output": "mean",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.12,
+  "relative_deviation": 6.966105252550002e-17,
+  "reference_accuracy": 6.966105252550002e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "typea-mean-five-readings",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.5,
+  "relative_deviation": 6.381409214887252e-13,
+  "reference_accuracy": 7.07106781186095e-13
+ },
+ {
+  "tool": "gtc",
+  "pair": "typeb-rectangular-half-width",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.89,
+  "relative_deviation": 6.481085995336591e-13,
+  "reference_accuracy": 1.7320508075677546e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-product-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-product-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.395238800149362e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-sum-with-covariance",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-sum-with-covariance",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.0816681711721685e-17,
+  "reference_accuracy": 2.0816681711721685e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-quotient-uncorrelated",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.7,
+  "relative_deviation": 9.420064141681832e-14,
+  "reference_accuracy": 1.1180339887497896e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-difference-with-covariance",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-difference-with-covariance",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.72,
+  "relative_deviation": 1.6835555854609118e-13,
+  "reference_accuracy": 1.1785113019773806e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-square-same-variable",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-square-same-variable",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.0816681711721685e-17,
+  "reference_accuracy": 2.0816681711721685e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-linear-combination",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-linear-combination",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.55,
+  "relative_deviation": 5.122994555891741e-13,
+  "reference_accuracy": 7.905694150416896e-13
+ },
+ {
+  "tool": "gtc",
+  "pair": "typea-mean-four-readings",
+  "output": "mean",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.254746920719163e-17,
+  "reference_accuracy": 4.254746920719163e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "typea-mean-four-readings",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.32,
+  "relative_deviation": 4.290345622655559e-12,
+  "reference_accuracy": 4.629100498882657e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "typeb-triangular-half-width",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.96,
+  "relative_deviation": 1.2974949309829761e-12,
+  "reference_accuracy": 2.0412414523219634e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-square-as-power",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "gtc",
+  "pair": "comb-square-as-power",
+  "output": "combined_standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.07,
+  "relative_deviation": 3.700743415417188e-17,
+  "reference_accuracy": 3.700743415417188e-17
+ },
+ {
+  "tool": "gtc",
+  "pair": "dof-welch-satterthwaite-two",
+  "output": "effective_degrees_of_freedom",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.24,
+  "relative_deviation": 8.354164470784303e-13,
+  "reference_accuracy": 3.89555555555881e-12
+ },
+ {
+  "tool": "gtc",
+  "pair": "dof-welch-satterthwaite-three",
+  "output": "effective_degrees_of_freedom",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.86,
+  "relative_deviation": 1.4814639372185957e-12,
+  "reference_accuracy": 1.604938271607316e-12
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.6691922871819005e-17,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.1111943483562372e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.164153218269348e-16,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.16,
+  "relative_deviation": 9.752248571444652e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "ucon-mcp",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.6691922871819005e-17,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 3.56,
+  "relative_deviation": 8.000711204658728e-13,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.18,
+  "relative_deviation": 1.1111943483562372e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.16,
+  "relative_deviation": 9.752248571444652e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "unit-converter-mcp",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.24,
+  "relative_deviation": 1.6217188900111887e-16,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.9,
+  "relative_deviation": 1.5363086178596762e-15,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.2,
+  "relative_deviation": 1.31711497934533e-16,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.3,
+  "relative_deviation": 2.220446049250313e-16,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.438062142861163e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-degf-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-units",
+  "pair": "conv-degc-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-inch-mm",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.1,
+  "relative_deviation": 5.594824691024411e-17,
+  "reference_accuracy": 5.594824691024411e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-pound-kg",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.6691922871819005e-17,
+  "reference_accuracy": 4.6691922871819005e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-kmh-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-kwh-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-degc-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.13,
+  "relative_deviation": 7.626150442503172e-17,
+  "reference_accuracy": 7.626150442503172e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-degf-degc",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-foot-m",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.02,
+  "relative_deviation": 1.0296031549454644e-17,
+  "reference_accuracy": 1.0296031549454644e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 4.378708505967906e-19,
+  "reference_accuracy": 4.378708505967906e-19
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-mph-ms",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.11,
+  "relative_deviation": 6.548487990630845e-17,
+  "reference_accuracy": 6.548487990630845e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-nautical-mile-km",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.04,
+  "relative_deviation": 2.301974305918251e-17,
+  "reference_accuracy": 2.301974305918251e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-litre-m3",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-atm-kpa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.805004631670763e-17,
+  "reference_accuracy": 2.805004631670763e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-bar-pa",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-calth-j",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-sqin-mm2",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.09,
+  "relative_deviation": 4.934018625155386e-17,
+  "reference_accuracy": 4.934018625155386e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-degf-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.05,
+  "relative_deviation": 2.438062142861163e-17,
+  "reference_accuracy": 2.438062142861163e-17
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-min-h",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-degf-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "mcp-gnu-units",
+  "pair": "conv-degc-interval-k",
+  "output": "value",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.0,
+  "relative_deviation": 0.0,
+  "reference_accuracy": 0.0
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typea-mean-five-readings",
+  "output": "mean",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.12,
+  "relative_deviation": 6.966105252550002e-17,
+  "reference_accuracy": 6.966105252550002e-17
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typea-mean-five-readings",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.5,
+  "relative_deviation": 6.381409214887252e-13,
+  "reference_accuracy": 7.07106781186095e-13
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typeb-rectangular-half-width",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.89,
+  "relative_deviation": 6.481085995336591e-13,
+  "reference_accuracy": 1.7320508075677546e-12
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typea-mean-four-readings",
+  "output": "mean",
+  "verdict": "pass",
+  "exact_reference": true,
+  "digits_lost": 0.08,
+  "relative_deviation": 4.254746920719163e-17,
+  "reference_accuracy": 4.254746920719163e-17
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typea-mean-four-readings",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.32,
+  "relative_deviation": 4.290345622655559e-12,
+  "reference_accuracy": 4.629100498882657e-12
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "typeb-triangular-half-width",
+  "output": "standard_uncertainty",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.96,
+  "relative_deviation": 1.2974949309829761e-12,
+  "reference_accuracy": 2.0412414523219634e-12
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "dof-welch-satterthwaite-two",
+  "output": "effective_degrees_of_freedom",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 4.24,
+  "relative_deviation": 8.354164470784303e-13,
+  "reference_accuracy": 3.89555555555881e-12
+ },
+ {
+  "tool": "measurement-uncertainty-mcp",
+  "pair": "dof-welch-satterthwaite-three",
+  "output": "effective_degrees_of_freedom",
+  "verdict": "pass",
+  "exact_reference": false,
+  "digits_lost": 3.86,
+  "relative_deviation": 1.4814639372185957e-12,
+  "reference_accuracy": 1.604938271607316e-12
+ }
+]
