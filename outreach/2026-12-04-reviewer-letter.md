@@ -1,6 +1,6 @@
 # Letter asking a metrologist to look at the uncertainty questions
 
-Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **Not sent. Waits for his yes.** The addressee is named in the conversation with the owner and is left out of this public file until he has answered.
+Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **Sent on 4 December 2026 at 10:43 (Madrid) after his yes.** The addressee is named in the conversation with the owner and is left out of this public file until he has answered.
 
 **Subject:** A request: would you look at 19 reference questions on measurement uncertainty?
 
