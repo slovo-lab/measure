@@ -69,3 +69,7 @@ Checked on 25 November 2026 at 21:00 (Madrid), in the owner's browser and mailbo
 - Mathmet (Pennecchi): no answer yet.
 
 3 December 2026, 20:10: **letter to NIST sent** (Dr William F. Guthrie, contact of SRD 140 in the data.gov record; william.guthrie@nist.gov; Gmail thread 1a23d4fe0f57d111) after the owner's yes: may Measure quote StRD certified values in its question file, with the citation? Until an answer, pairs point to NIST's files and read the values at run time (`sweeps/strd/fetch.py`).
+
+4 December 2026, 10:10 (Madrid): **proposal to mcpscore posted** as issue 280, https://github.com/mcp-box/mcpscore/issues/280, from the owner's account in his browser, after his yes to the text and his instruction to post it ("сделай все сам"). Text as in `2026-12-04-drafts.md` section 2, without the paragraph about a server with a high score (cut as untraceable). No answer yet.
+
+4 December 2026, 10:15: **three questions for laboratories: approved, not sent.** The plan assumed the owner already sends letters to laboratories about uncertainty budgets. His sent mail was searched today (with his permission to use the mailbox) and holds no such letter. There is nobody to add the questions for yet. Proposed to the owner: a list of laboratories from public accreditation registers and a short covering letter, shown to him before anything goes.
