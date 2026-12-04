@@ -17,6 +17,14 @@ Two issues the lab opened from the owner's account:
 
 Decided while writing, to keep the change small: `hp` keeps the mechanical value (745.69987 W) and its docstring is corrected, rather than changing the value to the electrical horsepower (746 W), which would change results by 4e-4. The British thermal unit (`1.05505585 kJ`, against the exact 1.05505585262 kJ, 2.5e-12) is not touched: it was not in either issue.
 
+## Check of 4 December 2026, 10:50 (Madrid), in a chat session with the owner
+
+**Step 1 done: astropy's AI policy was read.** What it asks, in our words: AI-assisted contributions are welcome; the contributor answers for everything submitted and must be able to explain every change in review; substantive AI use is described in the change description; the contributor engages with reviewers personally, and passing replies to or from an AI does not count; pull requests from autonomous agents are closed, because reviewers expect to talk to the human who controls the account.
+
+**What follows.** The lab's usual way (the AI writes, the owner says yes, the AI posts from his account and drafts the replies) does not meet that policy. The pull request can go only if the owner makes it his own: reads the three-line change until he can explain it, opens the pull request himself, and answers the review in his own words. Otherwise it is not sent, and the issues stay as they are. The decision is the owner's.
+
+**Step 3 not done:** both issue pages refused to load today (rate limit on github.com; the API is not open to this session for `astropy/astropy`). Step 2 (rebase on `main`) waits for the owner's decision.
+
 ## Before sending (not done by this session, and why)
 
 1. **Read astropy's AI policy**, linked from the top of `CONTRIBUTING.md`: https://github.com/astropy/astropy-project/blob/main/policies/ai-policy.md. "All contributions must comply" with it. The session's attempt to fetch it met an unanswered permission request (scheduled sessions have no one to approve it). The disclosure paragraph in `PR.md` is marked to be checked against it. If the policy does not allow a contribution written this way, the pull request is not sent and the issues stay as they are.
