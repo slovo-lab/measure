@@ -1,6 +1,6 @@
 # Three questions to accredited calibration laboratories: letter and list
 
-Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **Not sent. Waits for his yes to the list and to the text.** After his yes, Claude sends each letter separately from his mailbox (he gave that instruction on 4 December) and records it in `issues.md`.
+Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **Sent on 4 December 2026 at 10:20 (Madrid) to all 15, after his yes.** Names confirmed from the full UKAS schedules: 7 Universal Instrument Services Ltd, 9 Compli Group Ltd, 11 DM Calibration Limited, 12 Druck Limited, 13 Roxspur Measurement and Control Ltd, 14 Caltech Service Co Ltd, 15 ABLE Calibration Services Limited. After his yes, Claude sends each letter separately from his mailbox (he gave that instruction on 4 December) and records it in `issues.md`.
 
 Why this exists: the three questions were approved on 4 December as an addition to letters the owner sends to laboratories. His mailbox holds no such letters, so the questions go as a short letter of their own, from the project and not as part of any offer. Nothing is sold in it (the owner postponed commercialisation the same day).
 
