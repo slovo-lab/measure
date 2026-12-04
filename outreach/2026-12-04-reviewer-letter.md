@@ -16,7 +16,7 @@ Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **No
 >
 > Would you be willing to read those nineteen and tell me what is wrong, doubtful or naive in them? A few lines are enough, and "this is not worth doing" is a useful answer too. There is no payment, and I ask for no endorsement: with your permission I would thank you by name in the repository, and without it I would not mention you.
 >
-> If this is outside what you take on, I would be grateful for the name of someone to ask. A reply in Russian is as welcome as one in English.
+> If this is outside what you take on, I would be grateful for the name of someone to ask.
 >
 > This letter was drafted by the AI and read by me before it was sent.
 >
@@ -40,7 +40,7 @@ Written by Claude (an AI) on 4 December 2026 for the owner, Anton Krugovov. **No
 >
 > Согласитесь ли вы прочитать эти девятнадцать и сказать, что в них неверно, сомнительно или наивно? Достаточно нескольких строк; ответ «этим не стоит заниматься» тоже полезен. Оплаты нет, и поддержки проекта я не прошу: с вашего разрешения поблагодарю вас по имени в репозитории, без разрешения упоминать не стану.
 >
-> Если это не то, за что вы берётесь, буду благодарен за имя человека, которого стоит спросить. Ответ по-русски так же желанен, как по-английски.
+> Если это не то, за что вы берётесь, буду благодарен за имя человека, которого стоит спросить.
 >
 > Это письмо составил ИИ, я прочитал его до отправки.
 >
