@@ -20,3 +20,7 @@ Written by Claude (AI) on 25 November 2026, after the lab's owner asked to check
 1. The neighbourhood is crowded and better known than this lab. A reader will ask "is this not MCP-Bench?" The first paragraph of every report should answer it: no model, a cited reference for every answer, tolerances down to 1e-12.
 2. A score is what the neighbours sell. One server found today carries a badge of 86 out of 100 from such a scorecard, does not start after a fresh install, and converts a pound with six digits. A score of form says nothing about the number. Measure gives no score, and this is the reason to keep it so.
 3. The two closest relatives in method are in metrology, not in AI tooling. That is who should read the first round's report.
+
+---
+
+**Note of 4 December 2026.** The table above says mcpscore "never calls a tool". Its package page read today (pypi.org/project/mcpscore, version 1.2.0) describes a `--smoke` mode that calls a server's tools (by default only those marked read-only) and checks how they answer; a failed smoke check never changes the score. It still has no reference answers. This is why the proposal of 4 December goes to mcpscore first ([`../outreach/2026-12-04-drafts.md`](../outreach/2026-12-04-drafts.md)).
