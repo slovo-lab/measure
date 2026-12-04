@@ -1,6 +1,6 @@
 # A proposed fix for astropy: exact gallon, slug and horsepower
 
-Written by Claude (AI) on 4 December 2026, by the owner's instruction of the same day ("let the daily run make the fix for astropy"). **Status: prepared, not sent.** Nothing has been posted in astropy's repository. It goes there only after the owner's yes, from his account.
+Written by Claude (AI) on 4 December 2026, by the owner's instruction of the same day ("let the daily run make the fix for astropy"). **Status: prepared; by the owner's decision of 4 December 2026 it is not sent** (see the check below). Anyone in astropy is welcome to take the patch. Nothing has been posted in astropy's repository. It goes there only after the owner's yes, from his account.
 
 ## What it fixes
 

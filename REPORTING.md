@@ -22,6 +22,10 @@ Not reported one by one: a verdict of `incomplete` (see `FORMAT.md`), a task the
 - It contains: the version, a minimal example, what came back, what was expected and the source. It asks for nothing and suggests no particular fix unless one is obvious.
 - No second message if there is no answer.
 
+## The project's own rules about AI come first
+
+*Added on 4 December 2026 by the owner's decision.* Before anything is written in another project's repository (an issue, a comment, a pull request), its contributing guide and its policy on AI-assisted contributions, if it has one, are read that day, and what they ask is written into the draft shown to the owner. If the policy asks for a human who can explain the change and answers reviewers personally, the lab does not send a pull request in its usual way (the AI writes and posts, the owner says yes): either the owner makes the contribution his own, or it is not sent and the fix stays in `contrib/` for anyone to take. Why: astropy's policy, read on 4 December after a fix had already been prepared, closes pull requests from autonomous agents; two issues and a comment had been posted there earlier without reading it.
+
 ## Who presses the button
 
 Reports are sent from the owner's account. The rule above settles **whether** to report; it does not replace his look at **each text**: every report is shown to him in Russian and sent only after his "yes" to that text, in a session where he is present. Scheduled sessions prepare reports and never send them.
