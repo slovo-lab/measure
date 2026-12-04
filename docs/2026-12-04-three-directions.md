@@ -49,3 +49,37 @@ Services that score servers on form exist and are better known than this laborat
 
 - Whether PTB, Mathmet and CEM have answered the letters of 3 December.
 - How many people use the servers in which errors are found.
+
+---
+
+## Second pass, 4 December 2026 (later the same day)
+
+The owner asked for the three directions to be criticised once more and made stronger. Three assumptions did not survive a check against our own notes and one search.
+
+### Direction 1 was aimed by error rate alone
+
+**What is wrong.** The servers where errors turn up have almost no users. Our census of 28 November records weekly downloads for the unit servers it found: from 10 to 975. The libraries in the same note have 317 593 (convert) and 330 425 (@lhncbc/ucum-lhc, the unit code of health data) a week. An error in a server with 71 downloads helps nobody; a rounded constant in a library with 300 000 does.
+
+**Stronger.** Choose targets by use and consequence first, error rate second. In every field the first targets are the most downloaded libraries, then servers. For the January time track this means time-zone libraries beside the six servers of the pilot. In the census queue, convert and @lhncbc/ucum-lhc go before the eight small servers. The project's one-line description changes with it: not only "calculators that AI agents call" but "the numeric libraries that agents, and the code they write, rely on".
+
+**Still weak.** Mature libraries are where we found only small things (a gallon off by 1e-9). The honest claim is "verified, with evidence", and for a much-used library that is worth publishing too.
+
+### Direction 2 offered evidence about the wrong tool
+
+**What is wrong.** A sample pack for Pint answers no auditor's question, because laboratories do not calculate in Pint. A search today shows what they calculate in: spreadsheets. One vendor sells an uncertainty spreadsheet with a sheet of 18 test cases and says it can be kept as software validation evidence for ISO/IEC 17025 clause 7.11.2; another sells "audit validation dossiers" with its spreadsheet; a published paper validates a laboratory's spreadsheet by comparing it with independent software. So the need is real and already paid for, but the evidence comes from the vendor of the tool itself.
+
+**Stronger.** Sell an independent check of the laboratory's own calculation, whatever it is: spreadsheet, laboratory information system or AI assistant. We give reference cases with sourced answers (our Type A, Type B, combined, degrees-of-freedom and rounding pairs, written as inputs a person can type in); the laboratory runs them through its tool; we compare and write the report. AI is one case of it, not the whole. The report rests on public sources that anyone can recompute, so its value does not depend on our name; the laboratory's quality manager signs it, not we.
+
+**Still weak.** The price is likely small; free alternatives exist (compare with other software yourself); this is close to the owner's uncertainty-budget service and must not confuse its offer.
+
+### Direction 3 leaned on a channel as small as we are
+
+**What is wrong.** One scoring package found on 4 December shows 482 weekly downloads. A link from such a site reaches few people.
+
+**Stronger.** The channel with reach is the libraries themselves. A fix accepted by a library with hundreds of thousands of weekly downloads, with one line in its changelog naming the report, is seen by its users and is the kind of outside answer the check of 19 January counts. Three such threads are already open (js-quantities asked how we would fix it; convert-units has a fix from a third person; astropy confirmed and left it open). So: offer the fix as a pull request wherever a maintainer has answered, each after the owner's yes. The proposal to mcpscore stays, as a second, cheap attempt.
+
+**Still weak.** Maintainers owe us nothing; a changelog line cannot be asked for, only earned.
+
+### What all three had in common
+
+Each pointed at where we already stood (servers for agents) and not at where the users are (libraries, spreadsheets). The corrected order of work: first what is used, then what is wrong in it, then who needs proof.
