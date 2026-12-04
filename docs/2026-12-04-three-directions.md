@@ -83,3 +83,9 @@ The owner asked for the three directions to be criticised once more and made str
 ### What all three had in common
 
 Each pointed at where we already stood (servers for agents) and not at where the users are (libraries, spreadsheets). The corrected order of work: first what is used, then what is wrong in it, then who needs proof.
+
+---
+
+## Correction, 4 December 2026 (third pass, while writing the development plan)
+
+The paragraph "The weakness these answer" counts outside answers from the Russian watch list, which was five entries behind the English one. As of 3 December (`outreach/issues.md`): two reports are closed by a fix (mcp-simple-timeserver; convert-units 375 through pull request 376); mathjs has a maintainer's thanks and a contributor's pull request 3850; js-quantities has our pull request 154, opened on 3 December at a maintainer's invitation; astropy confirmed and left open; PTB forwarded our letter to the TraCIM team. So the critic's question is weaker than written above for libraries, and stands for servers with tens of downloads. In "Second pass", direction 3: js-quantities is already done; the next pull request is for astropy. The plan that follows from all three passes: [`2026-12-04-development-plan.ru.md`](2026-12-04-development-plan.ru.md).
