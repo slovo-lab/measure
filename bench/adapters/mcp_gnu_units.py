@@ -33,6 +33,8 @@ UNITS = {
     "delta_degC": "degC", "delta_degF": "degF",
     # Bare words, for the questions that do not say which reading is meant.
     "cal": "calorie", "gal": "gallon", "pt": "pint", "ton": "ton",
+    # definitions.units: US names by default (usquart, usfluidounce, uscup, ustablespoon).
+    "qt": "quart", "floz": "fluidounce", "cup": "cup", "tbsp": "tablespoon",
 }
 
 # Temperatures (not differences) are functions in this database.

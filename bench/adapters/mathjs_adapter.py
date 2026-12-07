@@ -24,6 +24,8 @@ UNITS = {
     "atm": "atm", "kPa": "kPa", "bar": "bar", "Pa": "Pa",
     "min": "min", "h": "h", "mV": "mV", "ohm": "ohm",
     "gal": "gallon", "pt": "pint", "ton": "ton",
+    # Its tablespoon is 15 mL by documented design (Unit.js: "// 15 mL").
+    "qt": "quart", "floz": "fluidounce", "cup": "cup", "tbsp": "tablespoon",
 }
 
 # Spellings for which the library has no unit.

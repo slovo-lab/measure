@@ -22,6 +22,8 @@ UNITS = {
     "V": "V", "A": "A", "W": "W", "mV": "mV",
     # Bare words, for the questions that do not say which reading is meant.
     "gal": "gal", "pt": "pnt", "ton": "t",
+    # lib/definitions/volume.js, imperial system.
+    "qt": "qt", "floz": "fl-oz", "cup": "cup", "tbsp": "Tbs",
 }
 
 NO_UNIT = {

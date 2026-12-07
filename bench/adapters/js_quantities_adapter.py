@@ -25,6 +25,8 @@ UNITS = {
     # The library's "cal" is 4.184 J, the thermochemical calorie.
     "cal_th": "cal", "cal": "cal",
     "gal": "gallon", "pt": "pint", "ton": "ton",
+    # The names of its unit table (<quart>, <fluid-ounce>, <cup>, <tablespoon>).
+    "qt": "quart", "floz": "fluid-ounce", "cup": "cup", "tbsp": "tablespoon",
     "min": "min", "h": "h", "mV": "mV", "ohm": "ohm",
 }
 

@@ -555,6 +555,11 @@ class Relations(unittest.TestCase):
                                      (F("98.6") - 32) / F("1.8") + F("273.15")),
             "rel-foot-twelve-inches": (F("0.3048"), 12 * F("0.0254")),
             "rel-gallon-eight-pints": (F(231), 8 * F("28.875")),
+            "rel-gallon-four-quarts": (F(231), 4 * F("57.75")),
+            # Handbook 44, C-6: 1 pt = 28.875 in^3 = 16 fl oz.
+            "rel-gallon-128-fluid-ounces": (F(231), 128 * (F("28.875") / 16)),
+            # C-25, C-26: cup = 8 fl oz, tablespoon = 1/2 fl oz.
+            "rel-cup-sixteen-tablespoons": (8 * (F("28.875") / 16), 16 * (F("28.875") / 32)),
             "rel-sum-order": (F("0.3048") + 6 * F("0.0254"), 6 * F("0.0254") + F("0.3048")),
             "rel-square-two-ways": (2 * F("2.000") * F("0.010"), 2 * F("2.000") * F("0.010")),
         }

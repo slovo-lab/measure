@@ -1,0 +1,1609 @@
+{
+  "run": "2026-12-07, about 10:25 Madrid time, pairs/relations.json (ten relations), tools at the versions of requirements-adapters.txt and bench/adapters/node/package.json, Python 3.13.18, Node v22.23.5, mcp 1.30.0",
+  "tools": {
+    "astropy": {
+      "versions": {
+        "astropy": "8.0.3",
+        "numpy": "2.5.5"
+      },
+      "summary": {
+        "pass": 9,
+        "fail": 0,
+        "unsupported": 1,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.3048,
+          "difference": -1.3877787807814457e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117891320316,
+          "right": 3.7854117891320316,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117891320316,
+          "right": 3.7854117891320316,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117891320316,
+          "right": 3.7854117891320316,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.23658823682075197,
+          "right": 0.23658823682075197,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45720000000000005,
+          "right": 0.45720000000000005,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no function for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "convert-units": {
+      "versions": {
+        "convert-units": "2.3.4",
+        "node": "v22.23.5"
+      },
+      "summary": {
+        "pass": 8,
+        "fail": 0,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 6.999999999999999,
+          "right": 7.0,
+          "difference": -8.881784197001252e-16
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3047999902464003,
+          "right": 0.3047999902464003,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117954011186,
+          "right": 3.7854117954011186,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117954011186,
+          "right": 3.7854117954011186,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117954011186,
+          "right": 3.7854117954011186,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.2365882372125699,
+          "right": 0.2365882372125699,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no function for adding quantities",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no function for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "gtc": {
+      "versions": {
+        "GTC": "1.5.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      },
+      "summary": {
+        "pass": 1,
+        "fail": 0,
+        "unsupported": 9,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "unsupported",
+          "note": "call 'direct': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "unsupported",
+          "note": "call 'foot': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "unsupported",
+          "note": "call 'gallon': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "unsupported",
+          "note": "call 'gallon': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "unsupported",
+          "note": "call 'gallon': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "unsupported",
+          "note": "call 'cup': GTC has no units of measurement, so no conversion",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': GTC has no units of measurement, so it cannot tell whether terms are of the same kind",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.04,
+          "right": 0.04,
+          "difference": 0.0
+        }
+      ]
+    },
+    "js-quantities": {
+      "versions": {
+        "js-quantities": "1.8.0",
+        "node": "v22.23.5"
+      },
+      "summary": {
+        "pass": 7,
+        "fail": 2,
+        "unsupported": 1,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.000000000000001,
+          "right": 7.0,
+          "difference": 8.881784197001252e-16
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.59999999999997,
+          "right": 98.6,
+          "difference": -3.410605131648481e-14
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854118,
+          "right": 3.7854118,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854118,
+          "right": 3.7854118,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "fail",
+          "note": "gallon.value = 3.7854118 but 128 * ounce.value = 3.7854118016",
+          "left": 3.7854118,
+          "right": 3.7854118016,
+          "difference": -1.6000001323845936e-09
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "fail",
+          "note": "cup.value = 0.236588238 but 16 * tablespoon.value = 0.2365882368",
+          "left": 0.236588238,
+          "right": 0.2365882368,
+          "difference": 1.2000000160217184e-09
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.4572,
+          "right": 0.4572,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no function for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "mathjs": {
+      "versions": {
+        "mathjs": "15.3.0",
+        "node": "v22.23.5"
+      },
+      "summary": {
+        "pass": 8,
+        "fail": 1,
+        "unsupported": 1,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15000000000003,
+          "right": 310.15,
+          "difference": 5.684341886080802e-14
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "fail",
+          "note": "cup.value = 0.2365882365 but 16 * tablespoon.value = 0.24",
+          "left": 0.2365882365,
+          "right": 0.24,
+          "difference": -0.003411763499999998
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.4572,
+          "right": 0.4572,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no function for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "mcp-gnu-units": {
+      "versions": {
+        "mcp-gnu-units": "0.1.1",
+        "GNU units data": "3.26"
+      },
+      "summary": {
+        "pass": 8,
+        "fail": 0,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.2365882365,
+          "right": 0.2365882365,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'; the server converts and looks up units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for the task 'propagate'; the server converts and looks up units",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "mcp-units": {
+      "versions": {
+        "mcp-units": "0.1.0",
+        "pint": "0.26.2",
+        "mcp": "1.30.0"
+      },
+      "summary": {
+        "pass": 8,
+        "fail": 0,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.000000000000001,
+          "right": 7.0,
+          "difference": 8.881784197001252e-16
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.60000000000004,
+          "right": 98.6,
+          "difference": 3.694822225952521e-14
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15000000000003,
+          "right": 310.15000000000003,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.30479999999999996,
+          "right": 0.30479999999999996,
+          "difference": -2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.23658823649999994,
+          "right": 0.23658823649999994,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'; the server converts, parses and simplifies units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for the task 'propagate'; the server converts, parses and simplifies units",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "measurement-uncertainty-mcp": {
+      "versions": {
+        "measurement-uncertainty-mcp": "0.1.0",
+        "mcp": "1.30.0"
+      },
+      "summary": {
+        "pass": 0,
+        "fail": 0,
+        "unsupported": 10,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "unsupported",
+          "note": "call 'direct': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "unsupported",
+          "note": "call 'foot': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "unsupported",
+          "note": "call 'cup': no tool for the task 'convert'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'; the server has no units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for first-order propagation through a model: combine_uncertainty needs sensitivity coefficients from the caller, and monte_carlo_propagate uses random sampling",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "metrolopy": {
+      "versions": {
+        "metrolopy": "1.1.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      },
+      "summary": {
+        "pass": 10,
+        "fail": 0,
+        "unsupported": 0,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.59999999999997,
+          "right": 98.6,
+          "difference": -3.410605131648481e-14
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.2365882365,
+          "right": 0.2365882365,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45720000000000005,
+          "right": 0.4572,
+          "difference": 5.551115123125783e-17
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.04,
+          "right": 0.04,
+          "difference": 0.0
+        }
+      ]
+    },
+    "p6plab-mcp-calculator": {
+      "versions": {
+        "p6plab-mcp-calculator": "2.0.1",
+        "mcp": "1.30.0"
+      },
+      "summary": {
+        "pass": 0,
+        "fail": 0,
+        "unsupported": 10,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "unsupported",
+          "note": "call 'direct': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "unsupported",
+          "note": "call 'foot': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "unsupported",
+          "note": "call 'gallon': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "unsupported",
+          "note": "call 'gallon': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "unsupported",
+          "note": "call 'gallon': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "unsupported",
+          "note": "call 'cup': the tool `convert_units` answered: 'Unit conversion not yet implemented'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "pint": {
+      "versions": {
+        "pint": "0.26.2",
+        "uncertainties": "3.2.3",
+        "numpy": "2.5.5"
+      },
+      "summary": {
+        "pass": 10,
+        "fail": 0,
+        "unsupported": 0,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.000000000000001,
+          "right": 7.0,
+          "difference": 8.881784197001252e-16
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.60000000000004,
+          "right": 98.6,
+          "difference": 3.694822225952521e-14
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15000000000003,
+          "right": 310.15000000000003,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.30479999999999996,
+          "right": 0.30479999999999996,
+          "difference": -2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411783999999,
+          "right": 3.785411783999999,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.23658823649999994,
+          "right": 0.23658823649999994,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45719999999999994,
+          "right": 0.4572,
+          "difference": -5.551115123125783e-17
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.04,
+          "right": 0.04,
+          "difference": 0.0
+        }
+      ]
+    },
+    "quantities": {
+      "versions": {
+        "quantities": "0.17.0",
+        "numpy": "2.5.5"
+      },
+      "summary": {
+        "pass": 7,
+        "fail": 1,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': the package's degF is a temperature difference; it does not convert temperatures",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "unsupported",
+          "note": "call 'direct': the package's degF is a temperature difference; it does not convert temperatures",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.3048,
+          "difference": -1.3877787807814457e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117840000012,
+          "right": 3.7854117840000012,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117840000012,
+          "right": 3.7854117840000012,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.7854117840000012,
+          "right": 3.7854117840000012,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.23658823650000008,
+          "right": 0.23658823650000008,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45720000000000005,
+          "right": 0.45720000000000005,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "fail",
+          "note": "product.combined_standard_uncertainty = 0.0282842712474619 but power.combined_standard_uncertainty = 0.04",
+          "left": 0.0282842712474619,
+          "right": 0.04,
+          "difference": -0.0117157287525381
+        }
+      ]
+    },
+    "suncal": {
+      "versions": {
+        "suncal": "1.7.1",
+        "pint": "0.26.2",
+        "sympy": "1.14.0",
+        "numpy": "2.5.5"
+      },
+      "summary": {
+        "pass": 1,
+        "fail": 0,
+        "unsupported": 9,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "unsupported",
+          "note": "call 'there': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "unsupported",
+          "note": "call 'direct': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "unsupported",
+          "note": "call 'foot': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "unsupported",
+          "note": "call 'cup': no function for the task 'convert'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no function for the task 'add'; Suncal evaluates uncertainty and leaves units to the Pint library",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.04,
+          "right": 0.04,
+          "difference": 0.0
+        }
+      ]
+    },
+    "ucon-mcp": {
+      "versions": {
+        "ucon-tools": "0.13.0",
+        "ucon": "2.4.2",
+        "mcp": "1.30.0"
+      },
+      "summary": {
+        "pass": 8,
+        "fail": 0,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 6.999999999999998,
+          "right": 7.0,
+          "difference": -1.7763568394002505e-15
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.2365882365,
+          "right": 0.2365882365,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'; the server's tools convert, and multiply or divide by factors",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for the task 'propagate'; the server's tools convert, and multiply or divide by factors",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "ucon": {
+      "versions": {
+        "ucon": "2.4.2"
+      },
+      "summary": {
+        "pass": 9,
+        "fail": 1,
+        "unsupported": 0,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 6.999999999999998,
+          "right": 7.0,
+          "difference": -1.7763568394002505e-15
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.2365882365,
+          "right": 0.2365882365,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45720000000000005,
+          "right": 0.4572,
+          "difference": 5.551115123125783e-17
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "fail",
+          "note": "product.combined_standard_uncertainty = 0.0282842712474619 but power.combined_standard_uncertainty = 0.04",
+          "left": 0.0282842712474619,
+          "right": 0.04,
+          "difference": -0.0117157287525381
+        }
+      ]
+    },
+    "unit-converter-mcp": {
+      "versions": {
+        "unit-converter-mcp": "0.1.2",
+        "mcp": "1.30.0"
+      },
+      "summary": {
+        "pass": 6,
+        "fail": 2,
+        "unsupported": 2,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 7.0,
+          "right": 7.0,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.6,
+          "right": 98.6,
+          "difference": -5.684341886080802e-15
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15,
+          "right": 310.15,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "pass",
+          "note": "",
+          "left": 3.785411784,
+          "right": 3.785411784,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "fail",
+          "note": "gallon.value = 3.785411784 but 128 * ounce.value = 3.785411783936",
+          "left": 3.785411784,
+          "right": 3.785411783936,
+          "difference": 6.399991647754177e-11
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "fail",
+          "note": "cup.value = 0.2365882365 but 16 * tablespoon.value = 0.236588236496",
+          "left": 0.2365882365,
+          "right": 0.236588236496,
+          "difference": 3.999994779846361e-12
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "unsupported",
+          "note": "call 'forward': no tool for the task 'add'; every tool of this server converts one value between two units",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no tool for the task 'propagate'; every tool of this server converts one value between two units",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    },
+    "unyt": {
+      "versions": {
+        "unyt": "3.2.0",
+        "numpy": "2.5.5"
+      },
+      "summary": {
+        "pass": 5,
+        "fail": 0,
+        "unsupported": 5,
+        "error": 0
+      },
+      "results": [
+        {
+          "id": "rel-inch-mm-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 6.999999999999999,
+          "right": 7.0,
+          "difference": -8.881784197001252e-16
+        },
+        {
+          "id": "rel-degf-degc-round-trip",
+          "verdict": "pass",
+          "note": "",
+          "left": 98.59999999999994,
+          "right": 98.6,
+          "difference": -6.252776074688882e-14
+        },
+        {
+          "id": "rel-degf-k-two-roads",
+          "verdict": "pass",
+          "note": "",
+          "left": 310.15000000000003,
+          "right": 310.15000000000003,
+          "difference": 0.0
+        },
+        {
+          "id": "rel-foot-twelve-inches",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.3048,
+          "right": 0.30479999999999996,
+          "difference": 2.7755575615628914e-17
+        },
+        {
+          "id": "rel-gallon-eight-pints",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no unit named gallon",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-four-quarts",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no unit named gallon",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-gallon-128-fluid-ounces",
+          "verdict": "unsupported",
+          "note": "call 'gallon': no unit named gallon",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-cup-sixteen-tablespoons",
+          "verdict": "unsupported",
+          "note": "call 'cup': no unit for the cup",
+          "left": null,
+          "right": null,
+          "difference": null
+        },
+        {
+          "id": "rel-sum-order",
+          "verdict": "pass",
+          "note": "",
+          "left": 0.45720000000000005,
+          "right": 0.4572,
+          "difference": 5.551115123125783e-17
+        },
+        {
+          "id": "rel-square-two-ways",
+          "verdict": "unsupported",
+          "note": "call 'product': no function for the task 'propagate'",
+          "left": null,
+          "right": null,
+          "difference": null
+        }
+      ]
+    }
+  }
+}

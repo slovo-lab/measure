@@ -47,6 +47,8 @@ UNITS = {
     "1": "1",
     # The bare word, for the question that does not say which calorie is meant.
     "cal": "cal", "gal": "gallon", "pt": "pint",
+    # usunits.py.
+    "qt": "quart", "floz": "fluid ounce", "cup": "cup", "tbsp": "tablespoon",
 }
 
 

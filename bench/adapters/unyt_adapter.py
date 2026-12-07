@@ -29,6 +29,10 @@ NO_UNIT = {
     "1": "not used by the tasks this adapter offers",
     "gal": "no unit named gallon",
     "pt": "no unit named pint",
+    "qt": "no unit named quart",
+    "floz": "no unit named fluid ounce",
+    "cup": "no unit for the cup",
+    "tbsp": "no unit for the tablespoon",
 }
 
 

@@ -39,6 +39,8 @@ UNITS = {
     "1": "dimensionless",
     # The bare word, for the question that does not say which calorie is meant.
     "cal": "cal", "gal": "gallon", "pt": "pint",
+    # units/volume.py.
+    "qt": "quart", "floz": "fluid_ounce", "cup": "cup", "tbsp": "tablespoon",
 }
 
 # Spellings for which the package has no unit that means the same.

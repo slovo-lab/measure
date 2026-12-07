@@ -30,6 +30,8 @@ UNITS = {
     "cal_th": "cal_th",
     # The bare word, for the question that does not say which calorie is meant.
     "cal": "cal", "gal": "gallon", "pt": "pint",
+    # comprehensive.ucon.toml.
+    "qt": "quart", "floz": "fluid_ounce", "cup": "cup", "tbsp": "tablespoon",
     "min": "min", "h": "h",
     "mV": "mV", "ohm": "ohm",
     "1": "1",
