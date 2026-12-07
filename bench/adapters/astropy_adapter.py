@@ -42,6 +42,9 @@ def _units():
         "min": u.min, "h": u.h, "mV": u.mV, "ohm": u.ohm,
         # Bare words, for the questions that do not say which reading is meant.
         "gal": imperial.gallon, "pt": imperial.pint, "ton": imperial.ton,
+        # US customary volume (imperial.py: quart, fluid_ounce, cup, tablespoon).
+        "qt": imperial.quart, "floz": imperial.fluid_ounce, "cup": imperial.cup,
+        "tbsp": imperial.tablespoon,
     }
 
 

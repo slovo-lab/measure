@@ -162,7 +162,7 @@ The lab's owner left this to the AI. Six tools were asked by hand what they take
 
 ## Units
 
-Units are written in plain ASCII: `mm`, `in`, `lb`, `kg`, `km/h`, `m/s`, `kW.h`, `J`, `degC`, `degF`, `K`, `mm^2`, `m`, `s`, `ft`, `mi`, `mi/h`, `nmi` (nautical mile), `km`, `L`, `m^3`, `atm`, `kPa`, `bar`, `Pa`, `cal_th` (thermochemical calorie), `in^2`, `min`, `h`, `V`, `mV`, `A`, `W`, `ohm`, `m^2`, `delta_degF` and `delta_degC` (a temperature difference), `1` (a pure number). `degC` and `degF` mean a temperature, with its offset; `delta_degC` and `delta_degF` mean a difference between two temperatures, with no offset. Each adapter translates these spellings into the spelling its tool expects.
+Units are written in plain ASCII: `mm`, `in`, `lb`, `kg`, `km/h`, `m/s`, `kW.h`, `J`, `degC`, `degF`, `K`, `mm^2`, `m`, `s`, `ft`, `mi`, `mi/h`, `nmi` (nautical mile), `km`, `L`, `m^3`, `atm`, `kPa`, `bar`, `Pa`, `cal_th` (thermochemical calorie), `in^2`, `min`, `h`, `V`, `mV`, `A`, `W`, `ohm`, `m^2`, `delta_degF` and `delta_degC` (a temperature difference), `1` (a pure number). For US customary volume (format version 2 examples and relations): `gal` (gallon), `pt` (liquid pint), `qt` (liquid quart), `floz` (fluid ounce), `cup` (measuring cup) and `tbsp` (measuring tablespoon), as NIST Handbook 44, Appendix C, defines them; an adapter maps each to the tool's own unit of that name and does not choose a reading for the tool. `degC` and `degF` mean a temperature, with its offset; `delta_degC` and `delta_degF` mean a difference between two temperatures, with no offset. Each adapter translates these spellings into the spelling its tool expects.
 
 ## Checking a file
 

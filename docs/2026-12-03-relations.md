@@ -44,3 +44,32 @@ Tolerance: relative 1e-12, except 1e-9 for the uncertainty relation (as in the p
 2. Add the two Handbook 44 relations that need new unit names in the adapters (quart and fluid ounce: 1 gal = 4 qt = 128 fl oz; cup and tablespoon: 1 cup = 16 tbsp, which mathjs fails by design since its cup is metric). The names have to be read in each tool's documentation first.
 3. The uncertainty of x − x (full correlation) waits for the fairness question in `PLAN.md`.
 4. Publish a relations table in the round of 4 January, separately from the pairs; `pairs/relations.json` is announced with it.
+
+## Added on 7 December 2026: three Handbook 44 relations, ten in all
+
+*Written by Claude (AI) in the scheduled session of 7 December. Raw results: [`2026-12-07-relations-results.json`](2026-12-07-relations-results.json).*
+
+Item 2 of "Next" is done. Four new unit spellings, `qt`, `floz`, `cup` and `tbsp` (US liquid quart, fluid ounce, measuring cup, measuring tablespoon; `FORMAT.md`, "Units"), mapped in eleven adapters to the name each tool itself defines. The names were read in each tool's own unit table as installed (Pint `default_en.txt`, ucon `comprehensive.ucon.toml`, MetroloPy `usunits.py`, quantities `units/volume.py`, astropy `units/imperial.py`, unyt `_unit_lookup_table.py`, mathjs `Unit.js`, js-quantities `quantities.js`, convert-units `definitions/volume.js`, unit-converter-mcp `tools/volume.py`, mcp-gnu-units `definitions.units`); mcp-units and ucon-mcp take the tables of Pint and ucon. unyt has only `qt_US` and `fl_oz_US` and no cup or tablespoon, so, as with the gallon, the bare names are not offered there.
+
+| Id | Asks | Source |
+|---|---|---|
+| `rel-gallon-four-quarts` | 1 gal in L is 4 × (1 qt in L) | Handbook 44, App. C, C-6 |
+| `rel-gallon-128-fluid-ounces` | 1 gal in L is 128 × (1 fl oz in L) | Handbook 44, App. C, C-25 (and C-6) |
+| `rel-cup-sixteen-tablespoons` | 1 cup in L is 16 × (1 tbsp in L) | Handbook 44, App. C, C-25, C-26 |
+
+All ten relations were run on all seventeen tools on 7 December at about 10:25 Madrid time, with the pinned versions. **The seven relations of 3 December gave the same verdicts as then, tool for tool.** On the three new ones:
+
+| Tool | quarts | fluid ounces | tablespoons |
+|---|---|---|---|
+| pint, ucon, metrolopy, quantities, astropy, convert-units, ucon-mcp, mcp-units, mcp-gnu-units | pass | pass | pass |
+| mathjs 15.3.0 | pass | pass | **fail** (by design) |
+| js-quantities 1.8.0 | pass | **fail** (4.2e-10) | **fail** (5.1e-9) |
+| unit-converter-mcp 0.1.2 | pass | **fail** (1.7e-11) | **fail** (1.7e-11) |
+| unyt | not offered | not offered | not offered |
+| gtc, suncal, measurement-uncertainty-mcp, p6plab-mcp-calculator | not offered | not offered | not offered |
+
+- **mathjs:** its tablespoon is 15 mL (the source says `// 15 mL`), its cup the US cup, so 16 tablespoons are 0.24 L against a cup of 0.2365882365 L. A documented choice: recorded, not reported (`REPORTING.md`). **Correction:** the "Next" list above said mathjs's *cup* is metric; it is the *tablespoon*. The prior-art note of 30 November had it right.
+- **js-quantities 1.8.0:** the fluid ounce (2.95735297e-5 m³), tablespoon and cup are rounded factors. **Already fixed upstream:** js-quantities 1.9.0 (published on npm on 3 December, after issue 153 and the pull request 154 from the owner's fork) has all four exact; run through the bench with 1.9.0 put in place for a moment, it passes all ten (9 pass, 1 not offered), then the pinned 1.8.0 was restored. Nothing to report. The pin moves to 1.9.0 with the January announcement.
+- **unit-converter-mcp 0.1.2:** reproduced by calling its function directly: fluid ounce 0.029573529562 L, tablespoon 0.014786764781 L, teaspoon 0.004928921594 L, all cut to 12 decimal places (exact: 0.0295735295625, 0.01478676478125, 0.00492892159375). A relative 1.7e-11 (5.1e-11 for the teaspoon): it fails the 1e-12 tolerance but changes no practical result. A draft for the owner: [`../reports/2026-12-07-unit-converter-mcp.md`](../reports/2026-12-07-unit-converter-mcp.md), not sent; its issue search is still to do.
+
+Still open from "Next": items 1 (census servers), 3 (x − x) and 4 (the table in the January round).

@@ -41,6 +41,9 @@ UNITS = {
     # Bare words, for the questions that do not say which reading is meant.
     "cal": ("convert_energy", "calorie"), "gal": ("convert_volume", "gallon"),
     "pt": ("convert_volume", "pint"), "ton": ("convert_mass", "ton"),
+    # tools/volume.py: the bare names default to the US units.
+    "qt": ("convert_volume", "quart"), "floz": ("convert_volume", "fluid ounce"),
+    "cup": ("convert_volume", "cup"), "tbsp": ("convert_volume", "tablespoon"),
 }
 
 # Spellings for which the server's lists have no unit.

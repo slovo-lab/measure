@@ -303,6 +303,174 @@
       "derivation": "1 gal = 231 in³ and 1 pt = 28.875 in³; 231 / 28.875 = 8. Whatever value a tool uses for the gallon in litres, its pint must be an eighth of it."
     },
     {
+      "id": "rel-gallon-four-quarts",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 1 US gallon to litres, and 1 US liquid quart to litres. The first result must be 4 times the second.",
+      "calls": [
+        {
+          "name": "gallon",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "gal",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        },
+        {
+          "name": "quart",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "qt",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "gallon.value",
+        "right": "4 * quart.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Handbook 44 (2026 edition), Appendix C, General Tables of Units of Measurement",
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition",
+          "locator": "Appendix C, page C-6, US liquid measure: 2 pints = 1 quart = 57.75 cubic inches; 4 quarts = 1 gallon = 231 cubic inches (table of definitions)",
+          "checked": "2026-11-30"
+        }
+      ],
+      "derivation": "1 gal = 231 in³ and 1 qt = 57.75 in³; 231 / 57.75 = 4. Whatever value a tool uses for the gallon in litres, its quart must be a quarter of it."
+    },
+    {
+      "id": "rel-gallon-128-fluid-ounces",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 1 US gallon to litres, and 1 US fluid ounce to litres. The first result must be 128 times the second.",
+      "calls": [
+        {
+          "name": "gallon",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "gal",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        },
+        {
+          "name": "ounce",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "floz",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "gallon.value",
+        "right": "128 * ounce.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Handbook 44 (2026 edition), Appendix C, General Tables of Units of Measurement",
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition",
+          "locator": "Appendix C, page C-25: 1 gallon (U.S.) = 231 cubic inches = 128 U.S. fluid ounces, exactly; page C-6, apothecaries fluid measure: 16 fluid ounces = 1 pint",
+          "checked": "2026-11-30"
+        }
+      ],
+      "derivation": "C-25 states 1 gal = 128 fl oz exactly; it also follows from C-6: 1 gal = 8 pt and 1 pt = 16 fl oz. Whatever value a tool uses for the gallon, its fluid ounce must be 1/128 of it."
+    },
+    {
+      "id": "rel-cup-sixteen-tablespoons",
+      "category": "self-consistency",
+      "kind": "relation",
+      "question": "Convert 1 US measuring cup to litres, and 1 US measuring tablespoon to litres. The first result must be 16 times the second.",
+      "calls": [
+        {
+          "name": "cup",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "cup",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        },
+        {
+          "name": "tablespoon",
+          "task": "convert",
+          "inputs": {
+            "value": "1",
+            "unit": "tbsp",
+            "to_unit": "L"
+          },
+          "outputs": [
+            {
+              "name": "value",
+              "unit": "L"
+            }
+          ]
+        }
+      ],
+      "relation": {
+        "kind": "equal",
+        "left": "cup.value",
+        "right": "16 * tablespoon.value",
+        "tolerance": {
+          "kind": "relative",
+          "value": "1e-12"
+        }
+      },
+      "sources": [
+        {
+          "document": "NIST Handbook 44 (2026 edition), Appendix C, General Tables of Units of Measurement",
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-44-current-edition",
+          "locator": "Appendix C, page C-25: 1 cup, measuring = 8 fluid ounces = 1/2 liquid pint, exactly; page C-26: 1 tablespoon, measuring = 3 teaspoons = 1/2 fluid ounce, exactly. The millilitre figures printed beside them (237 mL, 15 mL) are roundings (page C-21)",
+          "checked": "2026-11-30"
+        }
+      ],
+      "derivation": "1 cup = 8 fl oz and 1 tbsp = 1/2 fl oz, so 1 cup = 16 tbsp. A tool whose tablespoon is the metric 15 mL while its cup is the US cup fails this by design; that is recorded, not reported (REPORTING.md)."
+    },
+    {
       "id": "rel-sum-order",
       "category": "self-consistency",
       "kind": "relation",

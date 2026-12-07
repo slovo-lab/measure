@@ -29,6 +29,8 @@ UNITS = {
     "cal_th": "thermochemical_calorie",
     # The bare word, for the question that does not say which calorie is meant.
     "cal": "cal", "gal": "gallon", "pt": "pint", "ton": "ton",
+    # default_en.txt, US customary volume.
+    "qt": "quart", "floz": "fluid_ounce", "cup": "cup", "tbsp": "tablespoon",
     "min": "minute", "h": "hour",
     "mV": "millivolt", "ohm": "ohm",
     # Pint has separate units for temperature differences.
