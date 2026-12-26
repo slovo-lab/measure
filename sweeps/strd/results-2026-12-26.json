@@ -1,0 +1,1551 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "statsmodels": "0.15.0",
+  "simple-statistics": "8.0.1",
+  "mathjs": "15.3.0"
+ },
+ "measure": "digits of agreement with the exact answer (LRE), capped at 16; for lists, the worst element; for an exact zero, -log10 of the absolute error",
+ "rows": [
+  {
+   "tool": "limit",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.58
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 15.61
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.12,
+    "lag1_autocorrelation": 13.94
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 15.74,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 15.74,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 15.74,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.12,
+    "lag1_autocorrelation": 14.08
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.85,
+    "lag1_autocorrelation": 13.43
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.86
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.86
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.86
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.85
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.86,
+    "lag1_autocorrelation": 13.43
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.65,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.65
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.65
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 15.02,
+    "standard_deviation": 15.44,
+    "lag1_autocorrelation": 14.91
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46,
+    "lag1_autocorrelation": 12.23
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 15.79,
+    "standard_deviation": 9.46,
+    "lag1_autocorrelation": 11.93
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 8.25,
+    "lag1_autocorrelation": 11.03
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 15.95,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 15.95,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 15.95,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 15.31,
+    "standard_deviation": 8.25,
+    "lag1_autocorrelation": 10.73
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0,
+    "lag1_autocorrelation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "pandas",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.49,
+    "lag1_autocorrelation": 14.01
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 13.98,
+    "coefficient_standard_deviations": 14.0,
+    "residual_standard_deviation": 14.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.77,
+    "coefficient_standard_deviations": 13.58,
+    "residual_standard_deviation": 13.58,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.09,
+    "coefficient_standard_deviations": 13.81,
+    "residual_standard_deviation": 13.81,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.84
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.3
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.25,
+    "coefficient_standard_deviations": 13.73
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.22
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.stats.linregress",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.77,
+    "coefficient_standard_deviations": 11.78,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.77
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 13.51,
+    "coefficient_standard_deviations": 13.83,
+    "residual_standard_deviation": 13.83,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 6.24,
+    "coefficient_standard_deviations": 9.16,
+    "residual_standard_deviation": 11.76,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 12.39,
+    "coefficient_standard_deviations": 14.9,
+    "residual_standard_deviation": 14.19,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 6.24
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 6.24
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 12.07,
+    "coefficient_standard_deviations": 12.3
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Pontius",
+   "lre": {
+    "coefficients": 13.18
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 15.41,
+    "residual_standard_deviation": 15.32,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 15.41,
+    "residual_standard_deviation": 15.32,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NoInt1",
+   "lre": {
+    "coefficients": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 15.48,
+    "coefficient_standard_deviations": 15.46,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 15.48,
+    "coefficient_standard_deviations": 15.75,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 15.74
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 15.31
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "python statistics",
+   "dataset": "NoInt2",
+   "lre": {
+    "coefficients": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 14.25,
+    "coefficient_standard_deviations": 15.29,
+    "residual_standard_deviation": 14.97,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 0.0,
+    "coefficient_standard_deviations": 0.01,
+    "residual_standard_deviation": 0.82,
+    "r_squared": 2.94
+   },
+   "warnings": [
+    "SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined."
+   ],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 8.55,
+    "coefficient_standard_deviations": 0.0,
+    "residual_standard_deviation": 2.16,
+    "r_squared": 10.11
+   },
+   "warnings": [
+    "RuntimeWarning: invalid value encountered in sqrt",
+    "result not finite: coefficient_standard_deviations"
+   ],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 0.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 6.06
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 7.53,
+    "coefficient_standard_deviations": 0.01
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Filip",
+   "lre": {
+    "coefficients": 13.66
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Longley",
+   "lre": {
+    "coefficients": 14.73,
+    "coefficient_standard_deviations": 15.17,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Longley",
+   "lre": {
+    "coefficients": 10.99,
+    "coefficient_standard_deviations": 11.76,
+    "residual_standard_deviation": 12.78,
+    "r_squared": 14.82
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Longley",
+   "lre": {
+    "coefficients": 10.92,
+    "coefficient_standard_deviations": 7.97,
+    "residual_standard_deviation": 12.55,
+    "r_squared": 14.58
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Longley",
+   "lre": {
+    "coefficients": 10.99
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Longley",
+   "lre": {
+    "coefficients": 10.93
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 9.55,
+    "coefficient_standard_deviations": 8.3,
+    "residual_standard_deviation": 8.31,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 9.47,
+    "coefficient_standard_deviations": 9.68,
+    "residual_standard_deviation": 9.68,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 9.78
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 9.32
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 8.9,
+    "coefficient_standard_deviations": 9.74
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Wampler1",
+   "lre": {
+    "coefficients": 9.27
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 13.2,
+    "coefficient_standard_deviations": 15.15,
+    "residual_standard_deviation": 15.15,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 10.12,
+    "coefficient_standard_deviations": 10.63,
+    "residual_standard_deviation": 10.63,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 13.22,
+    "coefficient_standard_deviations": 14.35,
+    "residual_standard_deviation": 14.35,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 10.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 10.18
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 12.46,
+    "coefficient_standard_deviations": 14.53
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Wampler2",
+   "lre": {
+    "coefficients": 12.47
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 9.4,
+    "coefficient_standard_deviations": 9.84,
+    "residual_standard_deviation": 14.27,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 9.15,
+    "coefficient_standard_deviations": 10.37,
+    "residual_standard_deviation": 13.98,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 9.02
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 9.63
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 9.33,
+    "coefficient_standard_deviations": 10.55
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Wampler3",
+   "lre": {
+    "coefficients": 8.89
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 7.67,
+    "coefficient_standard_deviations": 9.84,
+    "residual_standard_deviation": 15.84,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 7.67,
+    "coefficient_standard_deviations": 10.37,
+    "residual_standard_deviation": 15.84,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 7.68
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 7.86
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 8.19,
+    "coefficient_standard_deviations": 10.55
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Wampler4",
+   "lre": {
+    "coefficients": 9.16
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "limit",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 16.0,
+    "coefficient_standard_deviations": 16.0,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (default, pinv)",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 5.67,
+    "coefficient_standard_deviations": 9.84,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 13.71
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "statsmodels OLS (qr)",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 5.68,
+    "coefficient_standard_deviations": 10.37,
+    "residual_standard_deviation": 16.0,
+    "r_squared": 13.16
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.linalg.lstsq",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 5.68
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "scipy.linalg.lstsq",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 5.86
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy.polyfit",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 6.22,
+    "coefficient_standard_deviations": 10.55
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "numpy Polynomial.fit",
+   "dataset": "Wampler5",
+   "lre": {
+    "coefficients": 7.44
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.83
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "Lew",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.83
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.79
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "Lottery",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.79
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "Mavro",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.12
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 13.87
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "Michelso",
+   "lre": {
+    "mean": 15.64,
+    "standard_deviation": 13.85
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "NumAcc1",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 16.0
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 14.21
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "NumAcc2",
+   "lre": {
+    "mean": 14.03,
+    "standard_deviation": 14.59
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "NumAcc3",
+   "lre": {
+    "mean": 15.2,
+    "standard_deviation": 9.46
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 15.95,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "NumAcc4",
+   "lre": {
+    "mean": 14.01,
+    "standard_deviation": 8.25
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.22
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "mathjs",
+   "dataset": "PiDigits",
+   "lre": {
+    "mean": 16.0,
+    "standard_deviation": 15.22
+   },
+   "warnings": [],
+   "error": null
+  },
+  {
+   "tool": "simple-statistics",
+   "dataset": "Norris",
+   "lre": {
+    "coefficients": 12.77,
+    "r_squared": 16.0
+   },
+   "warnings": [],
+   "error": null
+  }
+ ]
+}
