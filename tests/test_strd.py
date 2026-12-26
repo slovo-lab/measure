@@ -80,5 +80,17 @@ class Regression(unittest.TestCase):
         self.assertIsNone(strd.agreement("0.000000000000000", out["residual_standard_deviation"]))
 
 
+class LibraryRun(unittest.TestCase):
+    """sweeps/strd/run_libraries.py: the digits measure, without any library."""
+
+    def test_lre(self):
+        import run_libraries as rl
+        from decimal import Decimal
+        self.assertEqual(rl.lre(25.5, Decimal("25.5")), rl.CAP)
+        self.assertAlmostEqual(rl.lre(1.001, Decimal(1)), 3, places=6)
+        self.assertEqual(rl.lre(float("nan"), Decimal(1)), 0.0)
+        self.assertAlmostEqual(rl.lre(1e-9, Decimal(0)), 9, places=6)
+
+
 if __name__ == "__main__":
     unittest.main()
